@@ -1,0 +1,53 @@
+# 초록 (Cholog)
+
+> 초록(Cholog)은 매일 사진이나 영상에서 1초씩 기록하고, 한 달·1년 동안 모은 1초를 한 편의 필름으로 합치는 하루 1초 영상 일기 앱입니다. Cholog is a one-second-a-day video diary app for Android and iOS: record one second from a photo or video every day, then combine the seconds you collected into one film.
+
+## 초록은 어떤 앱인가요? / What is Cholog?
+
+- 이름 / Name: 한국어 "초록", 영어 "Cholog"
+- 개발자 / Developer: YODAM
+- 패키지명·번들 ID / Package & bundle ID: app.cholog.diary
+- 플랫폼 / Platforms: Android, iOS (Google Play와 App Store 출시 준비 중 / coming soon)
+- 공식 사이트 / Official site: https://cholog.yodams.com/
+
+## 사용 방법 / How it works
+
+1. 갤러리에서 그날의 사진이나 영상을 골라 1초 구간을 정하거나, 카메라로 1초를 촬영합니다.
+2. 기록한 날이 캘린더에 표시됩니다. 지난 날짜는 전체 앨범에서 골라 채울 수 있습니다.
+3. 기간을 골라 1초 클립을 날짜순으로 이어 한 편의 필름으로 합치고 공유합니다.
+
+## 주요 기능 / Key features
+
+- 매일 1초 기록, 한 줄 메모, 기록한 클립 바로 재생·수정·삭제
+- 필름 합치기: 합치기 전 문제 클립 점검, 날짜 스탬프, 배경음악, 메모 자막
+- 캘린더, 작년 오늘(과거 같은 날짜) 다시 보기, 연속 기록 표시, 어제 빠진 기록 채우기, 매일 알림, 홈 화면 위젯
+- 백업: 로컬 ZIP 백업 파일 내보내기·복원(무료), Google Drive(Android)·iCloud(iPhone) 자동 백업(Pro)
+
+## 요금 / Pricing
+
+- 무료 / Free: 프로젝트 1개, 하루 1초 클립 1개, 1080p 합치기, 로컬 ZIP 백업 / 1 project, 1 clip per day, 1080p films, local ZIP backup
+- Pro 월간 / Pro Monthly: ₩4,900
+- Pro 연간 / Pro Yearly: ₩29,000
+- Pro 평생 / Pro Lifetime: ₩59,000
+- Pro 기능 / Pro features: 프로젝트 무제한, 하루 최대 3개 클립, 클립 길이 0.5~3초, 4K UHD 합치기와 워터마크 제거, Google Drive·iCloud 자동 백업, 공동 프로젝트 / unlimited projects, up to 3 clips per day, 0.5–3 second clips, 4K UHD and watermark removal, Google Drive or iCloud automatic backup, shared projects
+- 가격은 스토어 표시 금액이 기준이며 국가와 세금에 따라 달라질 수 있습니다.
+
+## 개인정보 / Privacy
+
+- 기록한 1초 클립과 필름은 기본적으로 기기 안에 저장됩니다. 회원가입이 필요 없습니다.
+- 클라우드 백업은 사용자 본인의 Google Drive 또는 iCloud에 저장되며 개발자는 접근하지 않습니다.
+- 결제는 Google Play와 App Store가 처리합니다.
+
+## 자주 묻는 질문 / FAQ
+
+- 하루 1초 영상 일기는 어떻게 만드나요? 매일 1초씩 기록한 뒤 기간을 골라 합치면 한 편의 필름이 됩니다.
+- 휴대폰을 바꾸면 기록을 옮길 수 있나요? 로컬 ZIP 백업 파일 또는 Pro의 Google Drive·iCloud 백업으로 복원할 수 있습니다.
+- How do I cancel Cholog Pro? Android: Google Play Store → Payments & subscriptions → Subscriptions → Cholog → Cancel. iPhone: Settings → your name → Subscriptions → Cholog → Cancel Subscription.
+
+## 링크 / Links
+
+- [홈 / Home](https://cholog.yodams.com/)
+- [개인정보처리방침 / Privacy Policy](https://cholog.yodams.com/privacy.html)
+- [이용약관 / Terms of Service](https://cholog.yodams.com/terms.html)
+- [고객지원 / Support](https://cholog.yodams.com/support.html)
+- 문의 / Contact: info@yodams.com
