@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>초록(Cholog) — 하루 1초 영상 일기 앱, 매일 1초 기록 타임랩스</title>
-<meta name="description" content="매일 사진이나 영상에서 1초씩 기록하고, 한 달·1년 동안 모은 1초를 한 편의 필름으로 합치는 하루 1초 영상 일기 앱 초록(Cholog). 육아·일상 기록, 캘린더와 작년 오늘 보기, 내 Google Drive·iCloud 백업을 지원합니다.">
+<meta name="description" content="매일 사진이나 영상에서 1초씩 기록해 두세요. 한 달, 1년 동안 모은 1초를 한 편의 필름으로 합쳐 볼 수 있어요. 아이의 성장 기록이나 일상을 매일 1초씩 남기는 타임랩스로 쓰기 좋아요.">
 <meta name="theme-color" content="#FFFFFF">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -12,19 +12,36 @@
 <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="canonical" href="https://cholog.yodams.com/">
+<meta name="keywords" content="하루 1초 영상 일기, 매일 1초 기록, 1초 영상 만들기, 1 Second Everyday 대체 앱, 육아 타임랩스">
+<link rel="alternate" hreflang="ko" href="https://cholog.yodams.com/">
+<link rel="alternate" hreflang="en" href="https://cholog.yodams.com/en/">
+<link rel="alternate" hreflang="ja" href="https://cholog.yodams.com/ja/">
+<link rel="alternate" hreflang="de" href="https://cholog.yodams.com/de/">
+<link rel="alternate" hreflang="fr" href="https://cholog.yodams.com/fr/">
+<link rel="alternate" hreflang="es" href="https://cholog.yodams.com/es/">
+<link rel="alternate" hreflang="zh-Hant" href="https://cholog.yodams.com/zh-hant/">
+<link rel="alternate" hreflang="pt" href="https://cholog.yodams.com/pt/">
+<link rel="alternate" hreflang="x-default" href="https://cholog.yodams.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="초록 (Cholog)">
 <meta property="og:title" content="초록(Cholog) — 하루 1초 영상 일기 앱, 매일 1초 기록 타임랩스">
-<meta property="og:description" content="매일 1초씩 기록하고, 한 달·1년 동안 모은 1초를 한 편의 필름으로 합치는 하루 1초 영상 일기 앱 초록(Cholog).">
+<meta property="og:description" content="매일 사진이나 영상에서 1초씩 기록해 두세요. 한 달, 1년 동안 모은 1초를 한 편의 필름으로 합쳐 볼 수 있어요. 아이의 성장 기록이나 일상을 매일 1초씩 남기는 타임랩스로 쓰기 좋아요.">
 <meta property="og:url" content="https://cholog.yodams.com/">
 <meta property="og:image" content="https://cholog.yodams.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="초록(Cholog) 하루 1초 영상 일기 앱">
+<meta property="og:image:alt" content="초록(Cholog) — 하루 1초 영상 일기 앱, 매일 1초 기록 타임랩스">
 <meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="초록(Cholog) — 하루 1초 영상 일기 앱, 매일 1초 기록 타임랩스">
-<meta name="twitter:description" content="매일 1초씩 기록하고, 한 달·1년 동안 모은 1초를 한 편의 필름으로 합치는 하루 1초 영상 일기 앱 초록(Cholog).">
+<meta name="twitter:description" content="매일 사진이나 영상에서 1초씩 기록해 두세요. 한 달, 1년 동안 모은 1초를 한 편의 필름으로 합쳐 볼 수 있어요. 아이의 성장 기록이나 일상을 매일 1초씩 남기는 타임랩스로 쓰기 좋아요.">
 <meta name="twitter:image" content="https://cholog.yodams.com/assets/og-image.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -45,12 +62,21 @@
       "@id": "https://cholog.yodams.com/#app",
       "name": "초록",
       "alternateName": "Cholog",
-      "description": "초록(Cholog)은 매일 사진이나 영상에서 1초씩 기록하고, 기간을 골라 모은 1초를 한 편의 필름으로 합치는 하루 1초 영상 일기 앱입니다. 기록은 기본적으로 기기 안에 저장되고, 백업은 사용자 본인의 Google Drive 또는 iCloud에 저장됩니다.",
+      "description": "매일 사진이나 영상에서 1초씩 기록해 두세요. 한 달, 1년 동안 모은 1초를 한 편의 필름으로 합쳐 볼 수 있어요. 아이의 성장 기록이나 일상을 매일 1초씩 남기는 타임랩스로 쓰기 좋아요.",
       "url": "https://cholog.yodams.com/",
       "image": "https://cholog.yodams.com/assets/icon-512.png",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Android, iOS",
-      "inLanguage": ["ko", "en"],
+      "inLanguage": [
+        "ko",
+        "en",
+        "ja",
+        "de",
+        "fr",
+        "es",
+        "zh-Hant",
+        "pt"
+      ],
       "featureList": [
         "매일 사진·영상에서 1초 기록",
         "기간을 골라 1초 클립을 한 편의 필름으로 합치기",
@@ -60,24 +86,103 @@
         "Google Drive·iCloud 개인 클라우드 백업 (Pro)"
       ],
       "offers": [
-        { "@type": "Offer", "name": "무료", "price": "0", "priceCurrency": "KRW", "description": "프로젝트 1개, 하루 1초 클립 1개, 1080p 합치기, 로컬 ZIP 백업" },
-        { "@type": "Offer", "name": "Pro 월간", "price": "4900", "priceCurrency": "KRW", "description": "월간 자동 갱신 구독" },
-        { "@type": "Offer", "name": "Pro 연간", "price": "29000", "priceCurrency": "KRW", "description": "연간 자동 갱신 구독" },
-        { "@type": "Offer", "name": "Pro 평생", "price": "59000", "priceCurrency": "KRW", "description": "한 번 결제로 계속 이용" }
+        {
+          "@type": "Offer",
+          "name": "무료",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "description": "프로젝트 1개, 하루 1초 클립 1개, 1080p 합치기, 로컬 ZIP 백업"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro 월간",
+          "price": "4900",
+          "priceCurrency": "KRW",
+          "description": "월간 자동 갱신 구독"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro 연간",
+          "price": "29000",
+          "priceCurrency": "KRW",
+          "description": "연간 자동 갱신 구독"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro 평생",
+          "price": "59000",
+          "priceCurrency": "KRW",
+          "description": "한 번 결제로 계속 이용"
+        }
       ],
-      "publisher": { "@type": "Organization", "name": "YODAM", "email": "info@yodams.com", "url": "https://cholog.yodams.com/" }
+      "publisher": {
+        "@type": "Organization",
+        "name": "YODAM",
+        "email": "info@yodams.com",
+        "url": "https://cholog.yodams.com/"
+      }
     },
     {
       "@type": "FAQPage",
       "@id": "https://cholog.yodams.com/#faq",
       "inLanguage": "ko",
       "mainEntity": [
-        { "@type": "Question", "name": "하루 1초 영상 일기 앱 초록은 어떻게 사용하나요?", "acceptedAnswer": { "@type": "Answer", "text": "매일 갤러리에서 그날의 사진이나 영상을 골라 1초 구간을 정하거나, 카메라로 1초를 바로 촬영해 기록합니다. 기록이 쌓이면 기간을 골라 한 편의 필름으로 합칠 수 있습니다." } },
-        { "@type": "Question", "name": "초록은 무료로 어디까지 쓸 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "무료로 프로젝트 1개, 하루 1초 클립 1개, 1080p 필름 합치기, 로컬 ZIP 백업 파일 내보내기·복원을 이용할 수 있습니다. Pro는 월간 4,900원, 연간 29,000원, 평생 59,000원입니다." } },
-        { "@type": "Question", "name": "내 영상과 사진이 개발자 서버에 저장되나요?", "acceptedAnswer": { "@type": "Answer", "text": "아니요. 기록한 1초 클립과 필름은 기본적으로 휴대폰 안에 저장됩니다. 백업을 켜면 사용자 본인의 Google Drive 또는 iCloud에 저장되며, 개발자는 그 내용에 접근하지 않습니다." } },
-        { "@type": "Question", "name": "휴대폰을 바꾸면 기록을 옮길 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 무료로 로컬 ZIP 백업 파일을 내보내 새 휴대폰에서 복원할 수 있고, Pro에서는 Google Drive(Android) 또는 iCloud(iPhone) 백업에서 복원할 수 있습니다." } },
-        { "@type": "Question", "name": "작년 오늘 영상을 다시 볼 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 캘린더에서 날짜를 누르면 과거 같은 날짜에 기록한 1초 영상을 연도별로 다시 볼 수 있습니다." } },
-        { "@type": "Question", "name": "초록 Pro 구독은 어떻게 해지하나요?", "acceptedAnswer": { "@type": "Answer", "text": "Android는 Google Play 스토어의 정기 결제 메뉴에서, iPhone은 설정의 구독 메뉴에서 해지할 수 있습니다. 자세한 순서는 지원 페이지에 있습니다." } }
+        {
+          "@type": "Question",
+          "name": "하루 1초 영상 일기 앱 초록은 어떻게 사용하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "매일 갤러리에서 그날의 사진이나 영상을 골라 1초 구간을 정하거나, 카메라로 1초를 바로 촬영해 기록합니다. 기록이 쌓이면 기간을 골라 한 편의 필름으로 합칠 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "초록은 무료로 어디까지 쓸 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "무료로 프로젝트 1개, 하루 1초 클립 1개, 1080p 필름 합치기, 로컬 ZIP 백업 파일 내보내기·복원을 이용할 수 있습니다. Pro는 월간 4,900원, 연간 29,000원, 평생 59,000원입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "내 영상과 사진이 개발자 서버에 저장되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 기록한 1초 클립과 필름은 기본적으로 휴대폰 안에 저장됩니다. 백업을 켜면 사용자 본인의 Google Drive 또는 iCloud에 저장되며, 개발자는 그 내용에 접근하지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "휴대폰을 바꾸면 기록을 옮길 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 무료로 로컬 ZIP 백업 파일을 내보내 새 휴대폰에서 복원할 수 있고, Pro에서는 Google Drive(Android) 또는 iCloud(iPhone) 백업에서 복원할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "작년 오늘 영상을 다시 볼 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 캘린더에서 날짜를 누르면 과거 같은 날짜에 기록한 1초 영상을 연도별로 다시 볼 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "초록 Pro 구독은 어떻게 해지하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Android는 Google Play 스토어의 정기 결제 메뉴에서, iPhone은 설정의 구독 메뉴에서 해지할 수 있습니다. 자세한 순서는 지원 페이지에 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "1 Second Everyday 대신 쓸 수 있는 앱인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 초록에서도 매일 1초씩 기록하고 모은 영상을 한 편으로 합칠 수 있습니다. 사진과 영상을 모두 사용할 수 있으며, 회원가입 없이 기기에 저장됩니다."
+          }
+        }
       ]
     }
   ]
@@ -96,6 +201,7 @@
       <a href="/support.html">지원</a>
     </nav>
   </div>
+<nav class="language-switcher wrap" aria-label="언어"><span>언어</span><a href="/" lang="ko" hreflang="ko" aria-current="page">한국어</a><a href="/en/" lang="en" hreflang="en">English</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/fr/" lang="fr" hreflang="fr">Français</a><a href="/es/" lang="es" hreflang="es">Español</a><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/pt/" lang="pt" hreflang="pt">Português (Brasil)</a></nav>
 </header>
 
 <main id="main">
@@ -257,6 +363,7 @@
         <details><summary>휴대폰을 바꾸면 기록을 옮길 수 있나요?</summary><p>네. 무료로 로컬 ZIP 백업 파일을 내보내 새 휴대폰에서 복원할 수 있고, Pro에서는 Google Drive(Android) 또는 iCloud(iPhone) 백업에서 복원할 수 있습니다.</p></details>
         <details><summary>작년 오늘 영상을 다시 볼 수 있나요?</summary><p>네. 캘린더에서 날짜를 누르면 과거 같은 날짜에 기록한 1초 영상을 연도별로 다시 볼 수 있습니다.</p></details>
         <details><summary>초록 Pro 구독은 어떻게 해지하나요?</summary><p>Android는 Google Play 스토어의 정기 결제 메뉴에서, iPhone은 설정의 구독 메뉴에서 해지할 수 있습니다. 자세한 순서는 <a href="/support.html#cancel">지원 페이지</a>에 있습니다.</p></details>
+        <details><summary>1 Second Everyday 대신 쓸 수 있는 앱인가요?</summary><p>네. 초록에서도 매일 1초씩 기록하고 모은 영상을 한 편으로 합칠 수 있습니다. 사진과 영상을 모두 사용할 수 있으며, 회원가입 없이 기기에 저장됩니다.</p></details>
       </div>
     </div>
   </section>

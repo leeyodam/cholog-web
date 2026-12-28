@@ -176,3 +176,19 @@ tbody tr:last-child > * { border-bottom: 0; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
+
+/* Language navigation */
+.language-switcher { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 4px; padding-top: 4px; padding-bottom: 8px; font-size: 0.875rem; }
+.language-switcher > span { color: var(--ink-muted); margin-right: 8px; font-weight: 600; }
+.language-switcher a { display: inline-flex; align-items: center; min-height: 36px; padding: 4px 10px; border-radius: var(--radius-full); color: var(--ink-muted); text-decoration: none; }
+.language-switcher a:hover { background: var(--surface); color: var(--ink); }
+.language-switcher a[aria-current="page"] { background: var(--green-soft); color: var(--green-dark); font-weight: 700; }
+.language-switcher a:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.footer-language { flex-basis: 100%; margin: 0; color: var(--ink-muted); font-size: 0.875rem; }
+
+html:lang(ja) body, html:lang(zh-Hant) body { word-break: normal; line-break: strict; overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  .language-switcher { gap: 0 2px; }
+  .language-switcher > span { display: none; }
+  .language-switcher a { padding: 2px 8px; min-height: 34px; }
+}

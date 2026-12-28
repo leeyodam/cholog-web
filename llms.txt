@@ -51,3 +51,161 @@
 - [이용약관 / Terms of Service](https://cholog.yodams.com/terms.html)
 - [고객지원 / Support](https://cholog.yodams.com/support.html)
 - 문의 / Contact: info@yodams.com
+
+## Languages / 언어별 페이지
+
+- [한국어](https://cholog.yodams.com/)
+- [English](https://cholog.yodams.com/en/)
+- [日本語](https://cholog.yodams.com/ja/)
+- [Deutsch](https://cholog.yodams.com/de/)
+- [Français](https://cholog.yodams.com/fr/)
+- [Español](https://cholog.yodams.com/es/)
+- [繁體中文](https://cholog.yodams.com/zh-hant/)
+- [Português (Brasil)](https://cholog.yodams.com/pt/)
+
+## English — Cholog — 1-Second-a-Day Video Diary & Daily Video Journal
+
+> Save one second from a photo or video every day. Combine a month or a year of these seconds into one film to watch again. It's an easy way to make a daily time-lapse of your child growing up or your everyday life.
+
+- [Cholog home](https://cholog.yodams.com/en/)
+- Choose today's second
+- Build your calendar
+- Combine clips into one film
+- Automatically combine your one-second clips
+- Back up to your cloud and record together
+- Free: Export and restore local ZIP backups
+- Pro: Automatic backup and restore with Google Drive (Android) and iCloud (iPhone)
+- Pro: Record in the same project with family and friends
+- **How do I use Cholog, the 1-second-a-day video diary?** Every day, choose a photo or video from your gallery and select a one-second segment, or record one second with your camera. Once you've collected some clips, choose a date range and combine them into one film.
+- **What can I do with Cholog for free?** The free version includes 1 project, 1 one-second clip per day, 1080p films, and local ZIP backup export and restore. Pro costs ₩4,900 per month, ₩29,000 per year, or ₩59,000 for lifetime access.
+- **Are my videos and photos stored on the developer's server?** No. Your one-second clips and films are stored on your phone by default. If you turn on backup, they are stored in your own Google Drive or iCloud, and the developer cannot access them.
+- **Can I move my recordings to a new phone?** Yes. You can export a local ZIP backup for free and restore it on your new phone. With Pro, you can also restore from Google Drive (Android) or iCloud (iPhone).
+- **Can I watch videos from this day last year?** Yes. Tap a date on the calendar to watch the one-second videos you recorded on the same date in previous years.
+- **How do I cancel my Cholog Pro subscription?** On Android, cancel in the subscriptions section of Google Play. On iPhone, cancel in the Subscriptions section of Settings. For detailed instructions, see the  Support page.
+- **Is Cholog an alternative to 1 Second Everyday?** Yes. Cholog lets you record one second every day and combine your clips into one film. You can use both photos and videos, and your recordings are stored on your device without signing up.
+
+## 日本語 — Cholog — 毎日1秒の動画日記・1日1秒ムービー作成アプリ
+
+> 毎日、写真や動画から1秒ずつ記録しましょう。1か月、1年と集めた1秒を1本のフィルムにまとめて見返せます。子どもの成長記録や日常生活を、毎日1秒のタイムラプスとして残すのにぴったりです。
+
+- [Chologホーム](https://cholog.yodams.com/ja/)
+- 今日の1秒を選ぶ
+- カレンダーにためる
+- 1本のフィルムにまとめる
+- 1秒動画を自動で結合
+- 自分のクラウドにバックアップ、みんなで記録
+- 無料：ローカルZIPバックアップの書き出し・復元
+- Pro：Google Drive（Android）・iCloud（iPhone）への自動バックアップと復元
+- Pro：家族や友人と同じプロジェクトに記録できる共同記録
+- **毎日1秒の動画日記アプリChologは、どうやって使いますか？** 毎日、ギャラリーからその日の写真や動画を選んで1秒の範囲を決めるか、カメラで1秒撮影して記録します。記録がたまったら、期間を選んで1本のフィルムにまとめられます。
+- **Chologは無料でどこまで使えますか？** 無料版では、プロジェクト1個、1日1個の1秒クリップ、1080pでのフィルム結合、ローカルZIPバックアップの書き出し・復元を利用できます。Proは月額4,900ウォン、年額29,000ウォン、買い切り59,000ウォンです。
+- **動画や写真は開発者のサーバーに保存されますか？** いいえ。記録した1秒クリップとフィルムは、初期設定ではスマートフォン内に保存されます。バックアップをオンにすると、自分のGoogle DriveまたはiCloudに保存され、開発者はその内容にアクセスしません。
+- **機種変更したときに記録を移せますか？** はい。無料でローカルZIPバックアップを書き出し、新しいスマートフォンで復元できます。ProではGoogle Drive（Android）またはiCloud（iPhone）のバックアップからも復元できます。
+- **去年の今日の動画を見返せますか？** はい。カレンダーで日付をタップすると、過去の同じ日に記録した1秒動画を年ごとに見返せます。
+- **Cholog Proのサブスクリプションはどうやって解約しますか？** AndroidではGoogle Playストアの定期購入メニュー、iPhoneでは設定のサブスクリプションメニューから解約できます。詳しい手順はこちらのページをご覧ください： サポートページ。
+- **Chologは1 Second Everydayの代わりに使えますか？** はい。Chologでも毎日1秒ずつ記録し、集めたクリップを1本のフィルムにまとめられます。写真と動画の両方を使えて、会員登録なしで端末内に保存できます。
+
+## Deutsch — Cholog — Videotagebuch mit 1 Sekunde pro Tag
+
+> Speichere jeden Tag eine Sekunde aus einem Foto oder Video. Verbinde die Sekunden eines Monats oder eines Jahres zu einem Film. So erstellst du ganz einfach einen täglichen Zeitraffer von deinem Kind oder deinem Alltag.
+
+- [Cholog Startseite](https://cholog.yodams.com/de/)
+- Die heutige Sekunde auswählen
+- Kalender füllen
+- Clips zu einem Film verbinden
+- 1-Sekunden-Clips automatisch verbinden
+- In deiner Cloud sichern und gemeinsam aufnehmen
+- Kostenlos: Lokale ZIP-Backups exportieren und wiederherstellen
+- Pro: Automatisches Backup und Wiederherstellung mit Google Drive (Android) und iCloud (iPhone)
+- Pro: Gemeinsam mit Familie und Freunden im selben Projekt aufnehmen
+- **Wie benutze ich Cholog, das Videotagebuch mit einer Sekunde pro Tag?** Wähle jeden Tag ein Foto oder Video aus deiner Galerie und einen einsekündigen Ausschnitt oder nimm direkt eine Sekunde mit der Kamera auf. Wenn du einige Clips gesammelt hast, wähle einen Zeitraum und verbinde sie zu einem Film.
+- **Was kann ich mit Cholog kostenlos machen?** Die kostenlose Version umfasst 1 Projekt, 1 Clip pro Tag, Filme in 1080p sowie den Export und die Wiederherstellung lokaler ZIP-Backups. Pro kostet 4.900 ₩ pro Monat, 29.000 ₩ pro Jahr oder 59.000 ₩ für den lebenslangen Zugang.
+- **Werden meine Videos und Fotos auf dem Server des Entwicklers gespeichert?** Nein. Deine 1-Sekunden-Clips und Filme werden standardmäßig auf deinem Handy gespeichert. Wenn du das Backup aktivierst, werden sie in deinem eigenen Google Drive oder iCloud gespeichert. Der Entwickler hat keinen Zugriff darauf.
+- **Kann ich meine Aufnahmen auf ein neues Handy übertragen?** Ja. Du kannst kostenlos ein lokales ZIP-Backup exportieren und auf deinem neuen Handy wiederherstellen. Mit Pro kannst du auch ein Backup aus Google Drive (Android) oder iCloud (iPhone) wiederherstellen.
+- **Kann ich Videos vom gleichen Tag im letzten Jahr ansehen?** Ja. Tippe im Kalender auf ein Datum, um die 1-Sekunden-Videos anzusehen, die du in früheren Jahren am selben Tag aufgenommen hast.
+- **Wie kündige ich mein Cholog-Pro-Abo?** Auf Android kündigst du im Bereich für Abos bei Google Play. Auf dem iPhone kündigst du in den Einstellungen unter Abonnements. Eine ausführliche Anleitung findest du hier:  Support-Seite.
+- **Ist Cholog eine Alternative zu 1 Second Everyday?** Ja. Mit Cholog nimmst du jeden Tag eine Sekunde auf und verbindest deine Clips zu einem Film. Du kannst Fotos und Videos verwenden. Deine Aufnahmen werden ohne Registrierung auf deinem Gerät gespeichert.
+
+## Français — Cholog — Journal vidéo d’une seconde par jour
+
+> Enregistrez chaque jour une seconde d’une photo ou d’une vidéo. Assemblez les secondes d’un mois ou d’une année en un seul film. C’est un moyen simple de créer un time-lapse quotidien de votre enfant qui grandit ou de votre vie de tous les jours.
+
+- [Accueil Cholog](https://cholog.yodams.com/fr/)
+- Choisir la seconde du jour
+- Remplir votre calendrier
+- Assembler les clips en un film
+- Assembler automatiquement vos clips d’une seconde
+- Sauvegarder dans votre cloud et enregistrer ensemble
+- Gratuit : exporter et restaurer des sauvegardes ZIP locales
+- Pro : sauvegarde automatique et restauration avec Google Drive (Android) et iCloud (iPhone)
+- Pro : enregistrer dans le même projet avec votre famille et vos amis
+- **Comment utiliser Cholog, le journal vidéo d’une seconde par jour ?** Chaque jour, choisissez une photo ou une vidéo dans votre galerie et sélectionnez une seconde, ou filmez directement une seconde avec la caméra. Une fois quelques clips enregistrés, choisissez une période et assemblez-les en un film.
+- **Que puis-je faire gratuitement avec Cholog ?** La version gratuite comprend 1 projet, 1 clip d’une seconde par jour, des films en 1080p et l’export et la restauration de sauvegardes ZIP locales. Pro coûte 4 900 ₩ par mois, 29 000 ₩ par an ou 59 000 ₩ pour un accès à vie.
+- **Mes vidéos et mes photos sont-elles stockées sur le serveur du développeur ?** Non. Vos clips d’une seconde et vos films sont enregistrés sur votre téléphone par défaut. Si vous activez la sauvegarde, ils sont stockés dans votre propre Google Drive ou iCloud, et le développeur ne peut pas y accéder.
+- **Puis-je transférer mes enregistrements sur un nouveau téléphone ?** Oui. Vous pouvez exporter gratuitement une sauvegarde ZIP locale et la restaurer sur votre nouveau téléphone. Avec Pro, vous pouvez aussi restaurer une sauvegarde depuis Google Drive (Android) ou iCloud (iPhone).
+- **Puis-je revoir les vidéos du même jour l’année dernière ?** Oui. Touchez une date dans le calendrier pour revoir les vidéos d’une seconde enregistrées à la même date les années précédentes.
+- **Comment résilier mon abonnement Cholog Pro ?** Sur Android, résiliez dans la section des abonnements de Google Play. Sur iPhone, résiliez dans la section Abonnements des Réglages. Pour des instructions détaillées, consultez la  page d’assistance.
+- **Cholog est-il une alternative à 1 Second Everyday ?** Oui. Cholog vous permet d’enregistrer une seconde par jour et d’assembler vos clips en un film. Vous pouvez utiliser des photos et des vidéos, et vos enregistrements sont stockés sur votre appareil sans inscription.
+
+## Español — Cholog — Diario en vídeo de 1 segundo al día
+
+> Guarda cada día un segundo de una foto o un vídeo. Une los segundos de un mes o un año en una sola película para volver a verlos. Es una forma sencilla de crear un time-lapse diario de cómo crece tu hijo o de tu vida cotidiana.
+
+- [Inicio de Cholog](https://cholog.yodams.com/es/)
+- Elige el segundo de hoy
+- Completa tu calendario
+- Une los clips en una película
+- Une automáticamente tus clips de un segundo
+- Haz copias en tu nube y graba con otras personas
+- Gratis: exportar y restaurar copias de seguridad ZIP locales
+- Pro: copia de seguridad automática y restauración con Google Drive (Android) e iCloud (iPhone)
+- Pro: graba en el mismo proyecto con tu familia y amigos
+- **¿Cómo se usa Cholog, el diario en vídeo de un segundo al día?** Cada día, elige una foto o un vídeo de tu galería y selecciona un segundo, o graba un segundo directamente con la cámara. Cuando tengas varios clips, elige un periodo y únelos en una película.
+- **¿Qué puedo hacer gratis con Cholog?** La versión gratis incluye 1 proyecto, 1 clip de un segundo al día, películas en 1080p y exportación y restauración de copias ZIP locales. Pro cuesta 4.900 ₩ al mes, 29.000 ₩ al año o 59.000 ₩ por el acceso de por vida.
+- **¿Mis vídeos y fotos se guardan en el servidor del desarrollador?** No. Tus clips de un segundo y tus películas se guardan en tu teléfono de forma predeterminada. Si activas la copia de seguridad, se guardan en tu propio Google Drive o iCloud y el desarrollador no puede acceder a ellos.
+- **¿Puedo pasar mis grabaciones a un teléfono nuevo?** Sí. Puedes exportar gratis una copia de seguridad ZIP local y restaurarla en tu nuevo teléfono. Con Pro, también puedes restaurar desde Google Drive (Android) o iCloud (iPhone).
+- **¿Puedo ver los vídeos de este mismo día del año pasado?** Sí. Toca una fecha en el calendario para ver los vídeos de un segundo que grabaste en la misma fecha en años anteriores.
+- **¿Cómo cancelo mi suscripción a Cholog Pro?** En Android, cancélala en la sección de suscripciones de Google Play. En iPhone, cancélala en la sección Suscripciones de Ajustes. Para ver las instrucciones detalladas, consulta la  página de ayuda.
+- **¿Cholog es una alternativa a 1 Second Everyday?** Sí. Con Cholog puedes grabar un segundo cada día y unir tus clips en una película. Puedes usar fotos y vídeos, y tus grabaciones se guardan en tu dispositivo sin necesidad de registrarte.
+
+## 繁體中文 — Cholog — 每天一秒的影片日記 App
+
+> 每天從照片或影片中記錄一秒。把一個月、一年累積的一秒合併成一部影片，隨時回看。很適合用每天一秒的縮時影片，記錄孩子的成長或日常生活。
+
+- [Cholog 首頁](https://cholog.yodams.com/zh-hant/)
+- 選擇今天的一秒
+- 累積到日曆
+- 合併成一部影片
+- 自動合併一秒影片
+- 備份到自己的雲端，和別人一起記錄
+- 免費：匯出和還原本機 ZIP 備份
+- Pro：Google Drive（Android）、iCloud（iPhone）自動備份與還原
+- Pro：和家人、朋友在同一個專案中一起記錄
+- **每天一秒的影片日記 Cholog 要怎麼使用？** 每天從相簿選擇當天的照片或影片，選出一秒片段，或直接用相機拍攝一秒。累積一些紀錄後，選擇期間就能合併成一部影片。
+- **Cholog 免費版可以使用哪些功能？** 免費版可使用 1 個專案、每天 1 個一秒片段、1080p 影片合併，以及本機 ZIP 備份的匯出和還原。Pro 月訂閱為 4,900 韓元，年訂閱為 29,000 韓元，永久使用為 59,000 韓元。
+- **我的影片和照片會儲存在開發者的伺服器上嗎？** 不會。記錄的一秒片段和影片預設儲存在手機上。開啟備份後，會儲存在你自己的 Google Drive 或 iCloud，開發者無法存取這些內容。
+- **換手機時可以轉移紀錄嗎？** 可以。你可以免費匯出本機 ZIP 備份，並在新手機上還原。使用 Pro 也能從 Google Drive（Android）或 iCloud（iPhone）備份還原。
+- **可以重看去年今天的影片嗎？** 可以。在日曆上點選日期，就能依年份重看過去同一天記錄的一秒影片。
+- **如何取消 Cholog Pro 訂閱？** Android 可在 Google Play 商店的訂閱選單中取消，iPhone 可在「設定」的訂閱項目中取消。詳細步驟請參閱： 支援頁面。
+- **Cholog 可以當作 1 Second Everyday 的替代 App 嗎？** 可以。Cholog 讓你每天記錄一秒，並將片段合併成一部影片。照片和影片都能使用，不需註冊，紀錄會儲存在你的裝置上。
+
+## Português (Brasil) — Cholog — Diário em vídeo de 1 segundo por dia
+
+> Salve todos os dias um segundo de uma foto ou vídeo. Junte os segundos de um mês ou de um ano em um único filme para assistir de novo. É uma forma simples de criar um time-lapse diário do crescimento do seu filho ou do seu dia a dia.
+
+- [Início do Cholog](https://cholog.yodams.com/pt/)
+- Escolha o segundo de hoje
+- Preencha seu calendário
+- Junte os clipes em um filme
+- Junte automaticamente seus clipes de um segundo
+- Faça backup na sua nuvem e registre com outras pessoas
+- Grátis: exportar e restaurar backups ZIP locais
+- Pro: backup automático e restauração com Google Drive (Android) e iCloud (iPhone)
+- Pro: registre no mesmo projeto com familiares e amigos
+- **Como usar o Cholog, o diário em vídeo de um segundo por dia?** Todos os dias, escolha uma foto ou vídeo da sua galeria e selecione um segundo, ou grave um segundo na hora com a câmera. Depois de juntar alguns clipes, escolha um período e una tudo em um filme.
+- **O que posso fazer de graça com o Cholog?** A versão grátis inclui 1 projeto, 1 clipe de um segundo por dia, filmes em 1080p e exportação e restauração de backups ZIP locais. O Pro custa ₩ 4.900 por mês, ₩ 29.000 por ano ou ₩ 59.000 pelo acesso vitalício.
+- **Meus vídeos e fotos ficam salvos no servidor do desenvolvedor?** Não. Seus clipes de um segundo e seus filmes ficam salvos no seu celular por padrão. Se você ativar o backup, eles ficam salvos no seu próprio Google Drive ou iCloud, e o desenvolvedor não tem acesso a eles.
+- **Posso transferir meus registros para um celular novo?** Sim. Você pode exportar um backup ZIP local de graça e restaurá-lo no celular novo. Com o Pro, também pode restaurar do Google Drive (Android) ou do iCloud (iPhone).
+- **Posso assistir aos vídeos deste mesmo dia no ano passado?** Sim. Toque em uma data no calendário para assistir aos vídeos de um segundo que você gravou na mesma data em anos anteriores.
+- **Como cancelar minha assinatura do Cholog Pro?** No Android, cancele na seção de assinaturas do Google Play. No iPhone, cancele na seção Assinaturas dos Ajustes. Para ver as instruções detalhadas, consulte a  página de suporte.
+- **O Cholog é uma alternativa ao 1 Second Everyday?** Sim. Com o Cholog, você registra um segundo por dia e junta seus clipes em um filme. É possível usar fotos e vídeos, e seus registros ficam salvos no dispositivo sem precisar criar uma conta.
