@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="landing">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>App de 1 segundo por dia | Diário em vídeo Cholog</title>
-<meta name="description" content="O Cholog é um diário em vídeo de 1 segundo por dia. Salve 1 segundo de uma foto ou vídeo e crie um vídeo do crescimento do bebê, um diário do pet ou um resumo do ano.">
-<meta name="theme-color" content="#f7f8f6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#101412" media="(prefers-color-scheme: dark)">
+<title>App de 1 segundo por dia | Diário em vídeo Cholog sem conta</title>
+<meta name="description" content="Salve 1 segundo de uma foto ou vídeo todo dia sem criar conta. Faça vídeo do crescimento do bebê, diário do pet ou retrospectiva do ano com música e data.">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#f7f8f6">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="canonical" href="https://cholog.yodams.com/pt/">
@@ -23,13 +23,13 @@
 <link rel="alternate" hreflang="x-default" href="https://cholog.yodams.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cholog">
-<meta property="og:title" content="App de 1 segundo por dia | Diário em vídeo Cholog">
-<meta property="og:description" content="O Cholog é um diário em vídeo de 1 segundo por dia. Salve 1 segundo de uma foto ou vídeo e crie um vídeo do crescimento do bebê, um diário do pet ou um resumo do ano.">
+<meta property="og:title" content="App de 1 segundo por dia | Diário em vídeo Cholog sem conta">
+<meta property="og:description" content="Salve 1 segundo de uma foto ou vídeo todo dia sem criar conta. Faça vídeo do crescimento do bebê, diário do pet ou retrospectiva do ano com música e data.">
 <meta property="og:url" content="https://cholog.yodams.com/pt/">
 <meta property="og:image" content="https://cholog.yodams.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Calendário do Cholog e diário em vídeo de 1 segundo por dia">
+<meta property="og:image:alt" content="Calendário de fotos do Cholog e diário em vídeo de 1 segundo por dia">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="en_US">
@@ -39,13 +39,15 @@
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:locale:alternate" content="zh_TW">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="App de 1 segundo por dia | Diário em vídeo Cholog">
-<meta name="twitter:description" content="O Cholog é um diário em vídeo de 1 segundo por dia. Salve 1 segundo de uma foto ou vídeo e crie um vídeo do crescimento do bebê, um diário do pet ou um resumo do ano.">
+<meta name="twitter:title" content="App de 1 segundo por dia | Diário em vídeo Cholog sem conta">
+<meta name="twitter:description" content="Salve 1 segundo de uma foto ou vídeo todo dia sem criar conta. Faça vídeo do crescimento do bebê, diário do pet ou retrospectiva do ano com música e data.">
 <meta name="twitter:image" content="https://cholog.yodams.com/assets/og-image.png">
-<meta name="twitter:image:alt" content="Calendário do Cholog e diário em vídeo de 1 segundo por dia">
-<link rel="preload" as="image" type="image/webp" imagesrcset="/assets/shots/calendar-390.webp 390w, /assets/shots/calendar-520.webp 520w, /assets/shots/calendar-780.webp 780w" imagesizes="(max-width: 640px) calc(min(280px, 72vw) - 16px), 264px" fetchpriority="high">
+<meta name="twitter:image:alt" content="Calendário de fotos do Cholog e diário em vídeo de 1 segundo por dia">
+<link rel="preload" as="image" type="image/webp" imagesrcset="/assets/shots/calendar-390.webp 390w, /assets/shots/calendar-520.webp 520w, /assets/shots/calendar-780.webp 780w" imagesizes="(max-width: 599px) min(56vw, 248px), (max-width: 839px) 248px, 280px" fetchpriority="high">
 <link rel="preload" href="/styles.css" as="style">
+<link rel="preload" href="/assets/cholog-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
+<script src="/navigation.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -55,13 +57,23 @@
       "@id": "https://cholog.yodams.com/#org",
       "name": "YODAM",
       "email": "info@yodams.com",
-      "url": "https://cholog.yodams.com/"
+      "url": "https://cholog.yodams.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cholog.yodams.com/assets/icon-512.png",
+        "width": 512,
+        "height": 512
+      }
     },
     {
       "@type": "WebSite",
       "@id": "https://cholog.yodams.com/#website",
       "url": "https://cholog.yodams.com/",
       "name": "초록 (Cholog)",
+      "alternateName": [
+        "초록",
+        "Cholog"
+      ],
       "inLanguage": [
         "ko",
         "en",
@@ -74,6 +86,30 @@
       ],
       "publisher": {
         "@id": "https://cholog.yodams.com/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cholog.yodams.com/pt/#webpage",
+      "url": "https://cholog.yodams.com/pt/",
+      "name": "App de 1 segundo por dia | Diário em vídeo Cholog sem conta",
+      "description": "Salve 1 segundo de uma foto ou vídeo todo dia sem criar conta. Faça vídeo do crescimento do bebê, diário do pet ou retrospectiva do ano com música e data.",
+      "inLanguage": "pt-BR",
+      "dateModified": "2026-12-29",
+      "isPartOf": {
+        "@id": "https://cholog.yodams.com/#website"
+      },
+      "about": {
+        "@id": "https://cholog.yodams.com/#app"
+      },
+      "mainEntity": {
+        "@id": "https://cholog.yodams.com/#app"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://cholog.yodams.com/assets/og-image.png",
+        "width": 1200,
+        "height": 630
       }
     },
     {
@@ -83,12 +119,25 @@
       ],
       "@id": "https://cholog.yodams.com/#app",
       "name": "Cholog",
-      "alternateName": "초록",
-      "description": "Um diário em vídeo de 1 segundo por dia que junta os clipes diários em um filme.",
+      "alternateName": [
+        "초록",
+        "Cholog 1 segundo por dia"
+      ],
+      "description": "Diário privado em vídeo de 1 segundo por dia sem conta para iOS e Android. Crie vídeos do crescimento do bebê, diário do pet e retrospectiva do ano com música e data.",
+      "keywords": "app 1 segundo por dia, diário em vídeo, vídeo crescimento bebê, diário do pet, retrospectiva do ano vídeo, diário vídeo sem conta, pagamento único diário vídeo, calendário de fotos",
       "url": "https://cholog.yodams.com/pt/",
       "image": "https://cholog.yodams.com/assets/icon-512.png",
+      "screenshot": [
+        "https://cholog.yodams.com/assets/shots/calendar-780.jpg",
+        "https://cholog.yodams.com/assets/shots/record-780.jpg",
+        "https://cholog.yodams.com/assets/shots/compile-780.jpg",
+        "https://cholog.yodams.com/assets/shots/library-780.jpg"
+      ],
       "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Video Diary",
       "operatingSystem": "iOS, Android",
+      "softwareVersion": "1.0.0",
+      "isAccessibleForFree": true,
       "inLanguage": [
         "ko",
         "en",
@@ -99,7 +148,26 @@
         "zh-Hant",
         "pt-BR"
       ],
+      "featureList": [
+        "Sem conta ou login; armazenamento local no aparelho",
+        "Gravar 1 segundo ou escolher de fotos e vídeos",
+        "Preenchimento automático dos últimos 7, 14 ou 30 dias pela galeria",
+        "Calendário de fotos, sequência, preencher dias passados e memórias do mesmo dia",
+        "Juntar mês, ano ou período personalizado",
+        "5 proporções (9:16, 3:4, 1:1, 4:3, 16:9), música, data e legendas",
+        "Exportação 1080p grátis; Pro 4K UHD sem marca-d'água",
+        "Backup ZIP grátis; Pro iCloud e Google Drive",
+        "Lembrete diário, widget, modo escuro e 8 idiomas"
+      ],
       "installUrl": [
+        "https://apps.apple.com/app/id6853110525",
+        "https://play.google.com/store/apps/details?id=app.cholog.diary"
+      ],
+      "downloadUrl": [
+        "https://apps.apple.com/app/id6853110525",
+        "https://play.google.com/store/apps/details?id=app.cholog.diary"
+      ],
+      "sameAs": [
         "https://apps.apple.com/app/id6853110525",
         "https://play.google.com/store/apps/details?id=app.cholog.diary"
       ],
@@ -107,32 +175,73 @@
         {
           "@type": "Offer",
           "name": "Grátis",
+          "description": "1 clipe/dia, exportação 1080p, backup ZIP grátis (com anúncios)",
           "price": "0",
           "priceCurrency": "USD",
-          "availability": "https://schema.org/OnlineOnly"
+          "availability": "https://schema.org/OnlineOnly",
+          "url": "https://cholog.yodams.com/pt/#pricing"
         },
         {
           "@type": "Offer",
           "name": "Pro mensal",
+          "description": "Projetos ilimitados, vários clipes/dia, 0,5–3 s, 4K UHD, sem marca-d'água, nuvem, sem anúncios",
           "price": "3.99",
-          "priceCurrency": "USD"
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/OnlineOnly",
+          "url": "https://cholog.yodams.com/pt/#pricing"
         },
         {
           "@type": "Offer",
           "name": "Pro anual",
+          "description": "Assinatura anual (cerca de $2.08/mês)",
           "price": "24.99",
-          "priceCurrency": "USD"
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/OnlineOnly",
+          "url": "https://cholog.yodams.com/pt/#pricing"
         },
         {
           "@type": "Offer",
           "name": "Pro vitalício",
+          "description": "Pagamento único sem assinatura",
           "price": "49.99",
-          "priceCurrency": "USD"
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/OnlineOnly",
+          "url": "https://cholog.yodams.com/pt/#pricing"
         }
       ],
+      "creator": {
+        "@id": "https://cholog.yodams.com/#org"
+      },
       "publisher": {
         "@id": "https://cholog.yodams.com/#org"
       }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://cholog.yodams.com/pt/#howto",
+      "name": "Como fazer seu diário em vídeo de 1 segundo",
+      "description": "Sem cadastro: salve 1 segundo de uma foto ou vídeo todo dia e junte um mês ou um ano em um filme com música e data.",
+      "inLanguage": "pt-BR",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Escolher o segundo de hoje",
+          "text": "Grave 1 segundo com a câmera ou escolha 1 segundo de uma foto ou vídeo. Ao começar, você também pode preencher automaticamente os últimos 7, 14 ou 30 dias da galeria."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Preencher o calendário de fotos",
+          "text": "Cada dia aparece como miniatura com sua sequência ativa. Preencha dias esquecidos depois e reveja o mesmo dia de anos anteriores."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Juntar com música e data",
+          "text": "Junte este mês, este ano ou um período escolhido. Adicione data, legendas das notas, música de fundo e a proporção ideal."
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -144,7 +253,15 @@
           "name": "Como funciona um app de 1 segundo por dia?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Todo dia você escolhe 1 segundo de uma foto ou vídeo, ou grava 1 segundo com a câmera. Depois junta um período em um filme."
+            "text": "Todo dia você grava 1 segundo com a câmera ou escolhe 1 segundo de uma foto ou vídeo. Depois junta um mês, um ano ou um período próprio em um único filme."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Preciso criar conta ou fazer login?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O Cholog funciona sem cadastro. Seus registros ficam no aparelho; você só conecta iCloud ou Google Drive se ativar o backup na nuvem do Pro."
           }
         },
         {
@@ -152,55 +269,63 @@
           "name": "Posso criar um vídeo do crescimento do bebê?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. Salve 1 segundo do seu filho todo dia e junte um mês ou um ano em um vídeo de crescimento."
+            "text": "Sim. Salve 1 segundo do seu filho todo dia e monte o resumo do mês ou do primeiro ano. No Pro, você pode criar um projeto separado para cada filho."
           }
         },
         {
           "@type": "Question",
-          "name": "Posso manter um diário do pet?",
+          "name": "Serve para diário de pet, viagens ou treinos?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. Adicione fotos diárias do seu cachorro ou gato ao calendário e junte os dias que quiser."
+            "text": "Sim. Muitas pessoas usam para registrar cachorro ou gato, viagens, datas de casal e timelapses de treino."
           }
         },
         {
           "@type": "Question",
-          "name": "Como faço uma retrospectiva do ano?",
+          "name": "Posso usar fotos já tiradas e preencher dias esquecidos?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Abra a junção, escolha este ano ou um período próprio, adicione legendas e data, e salve ou compartilhe o filme."
+            "text": "Sim. Fotos e vídeos funcionam, e qualquer data passada pode ser preenchida. No início, você pode preencher automaticamente os últimos 7, 14 ou 30 dias pela galeria."
           }
         },
         {
           "@type": "Question",
-          "name": "O Cholog é grátis?",
+          "name": "Dá para colocar música, data, legendas e escolher 9:16 ou 16:9?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. O plano grátis permite 1 clipe por dia e a criação de filmes. Ele mostra banners e um anúncio em tela cheia depois de juntar."
+            "text": "Sim. Adicione música integrada ou seu próprio áudio, ajuste o volume original, mostre data e notas como legenda e exporte em 9:16, 3:4, 1:1, 4:3 ou 16:9."
           }
         },
         {
           "@type": "Question",
-          "name": "Quanto custa o Cholog Pro?",
+          "name": "O que está incluído no plano grátis?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nos EUA, o Pro custa $3.99 por mês, $24.99 por ano ou $49.99 vitalício. Na Coreia, os preços são ₩3,900, ₩24,000 e ₩49,000."
+            "text": "Inclui 1 clipe por dia, fotos e vídeos, exportação em 1080p, backup ZIP grátis, lembrete diário e widget. Exibe banners e um anúncio após juntar."
           }
         },
         {
           "@type": "Question",
-          "name": "Onde meus vídeos ficam salvos?",
+          "name": "Existe opção sem assinatura? Quanto custa o Cholog Pro?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Por padrão, eles ficam no seu aparelho. Você pode exportar um backup ZIP de graça. O Pro adiciona backup no iCloud ou Google Drive."
+            "text": "Sim. Além do mensal ($3.99) e anual ($24.99), o Pro vitalício custa $49.99 em pagamento único (₩3,900, ₩24,000 e ₩49,000 na Coreia)."
           }
         },
         {
           "@type": "Question",
-          "name": "Posso preencher um dia que esqueci?",
+          "name": "Como transfiro meus vídeos se trocar de celular?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. Abra uma data passada e adicione depois 1 segundo de uma foto ou vídeo."
+            "text": "Exporte grátis um backup ZIP nas configurações e restaure no aparelho novo, ou use iCloud e Google Drive com o Pro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O Cholog funciona no iPhone (iOS) e no Android?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Está disponível na App Store e no Google Play em 8 idiomas."
           }
         }
       ]
@@ -216,12 +341,16 @@
     <a class="brand" href="/pt/"><img src="/assets/icon-96.png" width="40" height="40" alt="">Cholog</a>
     <nav class="nav" aria-label="Menu principal">
       <div class="nav-links"><a href="#features">Recursos</a><a href="#pricing">Preços</a><a href="#faq">Perguntas</a><a href="/support.html">Suporte</a></div>
-      <details class="lang">
-  <summary aria-label="Idioma: Português">Português</summary>
+      <details class="lang" name="header-menu">
+  <summary aria-label="Idioma: Português">
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
+    Português
+  </summary>
   <div class="lang-menu"><a href="/" lang="ko" hreflang="ko">한국어</a><a href="/en/" lang="en" hreflang="en">English</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/fr/" lang="fr" hreflang="fr">Français</a><a href="/es/" lang="es" hreflang="es">Español</a><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/pt/" lang="pt-BR" hreflang="pt" aria-current="page">Português</a></div>
 </details>
-      <details class="menu">
-        <summary aria-label="Menu">Menu</summary>
+      <a class="download" href="#download">Baixar<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+      <details class="menu" name="header-menu">
+        <summary aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary>
         <div class="menu-panel"><a href="#features">Recursos</a><a href="#pricing">Preços</a><a href="#faq">Perguntas</a><a href="/support.html">Suporte</a></div>
       </details>
     </nav>
@@ -231,96 +360,97 @@
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap">
       <div class="hero-copy">
-        <h1 id="hero-title">Diário em vídeo de 1 segundo por dia</h1>
-        <p class="lead">Escolha 1 segundo de uma foto ou vídeo todo dia e junte um mês ou um ano em um único filme.</p>
+        <h1 id="hero-title"><span>Um segundo por dia<svg aria-hidden="true" viewBox="0 0 240 14" preserveAspectRatio="none"><path fill="currentColor" d="M2 11C51 0 176-4 237 8Q242 10 237 11C158 5 70 7 4 14Q-1 14 2 11Z"/></svg></span> para seu diário em vídeo</h1>
+        <p class="lead">Sem cadastro: salve 1 segundo de uma foto ou vídeo todo dia e junte um mês ou um ano em um filme com música e data.</p>
         <div class="stores">
   <a class="store-btn" href="https://apps.apple.com/app/id6853110525"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6 0 0-2.5-1-2.5-3.8zM14.1 5.9c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg><span><small>Baixar na</small><strong>App Store</strong></span></a>
   <a class="store-btn" href="https://play.google.com/store/apps/details?id=app.cholog.diary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17c0 .5.3.9.7 1.1L14.6 12 4.7 2.4C4.3 2.6 4 3 4 3.5z" fill="#34C77B"/><path d="M17.8 8.9 14.6 12l3.2 3.1 3-1.7c1-.6 1-1.9 0-2.5l-3-1.7z" fill="#F5C542"/><path d="M4.7 2.4 14.6 12l3.2-3.1L6.6 1.9c-.7-.4-1.4-.2-1.9.5z" fill="#E5534B"/><path d="m4.7 21.6 9.9-9.6 3.2 3.1-11.2 7c-.7.4-1.4.2-1.9-.5z" fill="#4C8DF6"/></svg><span><small>Disponível no</small><strong>Google Play</strong></span></a>
 </div>
       </div>
-      <figure class="hero-visual">
+      <div class="hero-visual">
+        <div class="moment coffee" aria-hidden="true"><span>12.01</span></div><div class="moment leaves" aria-hidden="true"><span>12.02</span></div><div class="moment rooftops" aria-hidden="true"><span>12.11</span></div><div class="moment street" aria-hidden="true"><span>12.21</span></div>
         <div class="phone"><picture>
-  <source type="image/webp" srcset="/assets/shots/calendar-390.webp 390w, /assets/shots/calendar-520.webp 520w, /assets/shots/calendar-780.webp 780w" sizes="(max-width: 640px) calc(min(280px, 72vw) - 16px), 264px">
-  <img src="/assets/shots/calendar-780.jpg" width="780" height="1690" alt="Calendário do Cholog com miniaturas de fotos e sequência de dias seguidos." fetchpriority="high">
+  <source type="image/webp" srcset="/assets/shots/calendar-390.webp 390w, /assets/shots/calendar-520.webp 520w, /assets/shots/calendar-780.webp 780w" sizes="(max-width: 599px) min(56vw, 248px), (max-width: 839px) 248px, 280px">
+  <img src="/assets/shots/calendar-780.jpg" width="780" height="1690" alt="Calendário do diário em vídeo Cholog com miniaturas diárias de fotos e sequência de dias." fetchpriority="high">
 </picture></div>
-        <figcaption>Calendário do Cholog com miniatura de foto em cada dia registrado</figcaption>
-      </figure>
+      </div>
     </div>
   </section>
 
   <section class="section section-surface" aria-labelledby="how-title">
     <div class="wrap">
-      <div class="section-head"><h2 id="how-title">Como fazer o diário de 1 segundo</h2></div>
-      <ol class="steps"><li><h3>Escolher o segundo de hoje</h3><p>Escolha 1 segundo de uma foto ou vídeo, ou grave 1 segundo com a câmera.</p></li><li><h3>Preencher o calendário</h3><p>Cada dia registrado aparece como miniatura. Você pode preencher depois os dias que esqueceu.</p></li><li><h3>Criar um filme</h3><p>Junte os clipes deste mês, deste ano ou de um período escolhido em um único vídeo.</p></li></ol>
+      <div class="section-head"><h2 id="how-title">Como fazer seu diário em vídeo de 1 segundo</h2></div>
+      <ol class="steps"><li><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="14" r="3.5"/></svg><h3>Escolher o segundo de hoje</h3><p>Grave 1 segundo com a câmera ou escolha 1 segundo de uma foto ou vídeo. Ao começar, você também pode preencher automaticamente os últimos 7, 14 ou 30 dias da galeria.</p></li><li><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg><h3>Preencher o calendário de fotos</h3><p>Cada dia aparece como miniatura com sua sequência ativa. Preencha dias esquecidos depois e reveja o mesmo dia de anos anteriores.</p></li><li><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 4v16M18 4v16M2 9h4m12 0h4M2 15h4m12 0h4M10 9l4 3-4 3z"/></svg><h3>Juntar com música e data</h3><p>Junte este mês, este ano ou um período escolhido. Adicione data, legendas das notas, música de fundo e a proporção ideal.</p></li></ol>
     </div>
   </section>
 
   <section class="section" id="features" aria-labelledby="features-title">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="features-title">O que o diário em vídeo faz</h2>
-        <p>Notas curtas, calendário de fotos, lembretes e widget na tela inicial ajudam a manter o hábito.</p>
+        <h2 id="features-title">O que o diário em vídeo Cholog faz</h2>
+        <p>Do preenchimento rápido da galeria até música, carimbo de data e backup ZIP grátis: tudo para manter seu diário em vídeo.</p>
       </div>
-      <article class="feature-block">
+      <div class="feature-picker" role="radiogroup" aria-labelledby="features-title"><label><input type="radio" name="feature" value="record" aria-controls="record" checked><span>Gravar</span></label><label><input type="radio" name="feature" value="calendar" aria-controls="calendar"><span>Calendário</span></label><label><input type="radio" name="feature" value="compile" aria-controls="compile"><span>Juntar</span></label><label><input type="radio" name="feature" value="library" aria-controls="library"><span>Biblioteca</span></label></div>
+      <div class="feature-preview"><article class="feature-block" id="record">
   <div>
-    <h3>Escolher ou gravar 1 segundo</h3>
-    <p>Grave 1 segundo com a câmera ou escolha o momento em uma foto ou vídeo que você já tem. Uma nota curta é opcional.</p>
-    <ul><li>1 clipe por dia no plano grátis</li><li>Fotos e vídeos</li><li>Nota curta</li></ul>
+    <h3>Escolher 1 segundo de fotos ou vídeos</h3>
+    <p>Grave 1 segundo na hora ou escolha o instante certo nas fotos e vídeos que você já tem. Escreva uma nota curta ou preencha automaticamente os últimos 7, 14 ou 30 dias.</p>
+    <ul><li>1 clipe por dia grátis e sem conta</li><li>Funciona com fotos e vídeos</li><li>Nota curta diária e preenchimento rápido da galeria</li></ul>
   </div>
   <figure class="shot">
     <div class="phone"><picture>
-  <source type="image/webp" srcset="/assets/shots/record-390.webp 390w" sizes="(max-width: 640px) calc(min(280px, 72vw) - 16px), 264px">
-  <img src="/assets/shots/record-390.jpg" width="390" height="845" alt="Tela do Cholog para gravar 1 segundo ou escolher um clipe da galeria." loading="lazy" decoding="async" fetchpriority="low">
+  <source type="image/webp" srcset="/assets/shots/record-390.webp 390w, /assets/shots/record-520.webp 520w, /assets/shots/record-780.webp 780w" sizes="248px">
+  <img src="/assets/shots/record-780.jpg" width="780" height="1690" alt="Tela do Cholog para gravar 1 segundo ou escolher um clipe de fotos e vídeos." loading="lazy" decoding="async">
 </picture></div>
     <figcaption>Gravar 1 segundo ou escolher da galeria</figcaption>
   </figure>
-</article><article class="feature-block reverse">
-  <figure class="shot">
-    <div class="phone"><picture>
-  <source type="image/webp" srcset="/assets/shots/calendar-390.webp 390w" sizes="(max-width: 640px) calc(min(280px, 72vw) - 16px), 264px">
-  <img src="/assets/shots/calendar-390.jpg" width="390" height="845" alt="Calendário mensal do Cholog com miniaturas de fotos nos dias registrados." loading="lazy" decoding="async" fetchpriority="low">
-</picture></div>
-    <figcaption>Ver o mês como um calendário de fotos</figcaption>
-  </figure>
+</article><article class="feature-block" id="calendar">
   <div>
-    <h3>Calendário com miniaturas e sequência</h3>
-    <p>Os dias registrados aparecem como fotos no calendário. A sequência ajuda a continuar, e os dias perdidos podem ser preenchidos depois.</p>
-    <ul><li>Miniaturas diárias</li><li>Sequência de dias</li><li>Preencher dias passados</li></ul>
-  </div>
-</article><article class="feature-block">
-  <div>
-    <h3>Juntar clipes em um filme</h3>
-    <p>Junte clipes de 1 segundo de um mês, um ano ou um período escolhido. Adicione legendas e data, depois salve ou compartilhe o filme.</p>
-    <ul><li>Mês, ano ou período próprio</li><li>Legendas e data</li><li>Salvar e compartilhar</li></ul>
+    <h3>Calendário de fotos, sequência e memórias</h3>
+    <p>Os dias registrados viram um calendário visual. A sequência ajuda a manter o hábito, dias perdidos podem ser preenchidos depois e memórias do mesmo dia reaparecem.</p>
+    <ul><li>Calendário mensal com miniaturas</li><li>Sequência diária e atalho para preencher ontem</li><li>Preencher dias passados e rever o mesmo dia</li></ul>
   </div>
   <figure class="shot">
     <div class="phone"><picture>
-  <source type="image/webp" srcset="/assets/shots/compile-390.webp 390w" sizes="(max-width: 640px) calc(min(280px, 72vw) - 16px), 264px">
-  <img src="/assets/shots/compile-390.jpg" width="390" height="845" alt="Tela do Cholog para juntar os clipes deste mês em um filme." loading="lazy" decoding="async" fetchpriority="low">
+  <source type="image/webp" srcset="/assets/shots/calendar-390.webp 390w, /assets/shots/calendar-520.webp 520w, /assets/shots/calendar-780.webp 780w" sizes="248px">
+  <img src="/assets/shots/calendar-780.jpg" width="780" height="1690" alt="Calendário mensal do Cholog com miniaturas de fotos e sequência de dias." loading="lazy" decoding="async">
 </picture></div>
-    <figcaption>Juntar um período em um filme</figcaption>
+    <figcaption>Ver o mês inteiro em um calendário de fotos</figcaption>
   </figure>
-</article><article class="feature-block reverse">
+</article><article class="feature-block" id="compile">
+  <div>
+    <h3>Juntar clipes com música, data e proporção</h3>
+    <p>Junte clipes de um mês, um ano ou um período próprio. Coloque música integrada ou seu áudio, 4 estilos de data, legendas e 5 proporções incluindo 9:16 e 16:9.</p>
+    <ul><li>Mês, ano ou período personalizado</li><li>Data, legendas, música integrada ou própria</li><li>Proporções 9:16, 3:4, 1:1, 4:3 e 16:9</li></ul>
+  </div>
   <figure class="shot">
     <div class="phone"><picture>
-  <source type="image/webp" srcset="/assets/shots/library-390.webp 390w" sizes="(max-width: 640px) calc(min(280px, 72vw) - 16px), 264px">
-  <img src="/assets/shots/library-390.jpg" width="390" height="845" alt="Biblioteca do Cholog com vídeos mensais prontos para assistir." loading="lazy" decoding="async" fetchpriority="low">
+  <source type="image/webp" srcset="/assets/shots/compile-390.webp 390w, /assets/shots/compile-520.webp 520w, /assets/shots/compile-780.webp 780w" sizes="248px">
+  <img src="/assets/shots/compile-780.jpg" width="780" height="1690" alt="Tela do Cholog para juntar clipes com período, proporção, data, legendas e música." loading="lazy" decoding="async">
 </picture></div>
-    <figcaption>Rever os filmes na biblioteca</figcaption>
+    <figcaption>Escolher período, proporção e música do filme</figcaption>
   </figure>
+</article><article class="feature-block" id="library">
   <div>
-    <h3>Rever os filmes prontos</h3>
-    <p>Os filmes juntados ficam na biblioteca. Você pode abrir o resumo de um mês ou ano, salvar ou compartilhar.</p>
-    <ul><li>Biblioteca de filmes</li><li>Assistir de novo</li><li>Salvar e compartilhar</li></ul>
+    <h3>Rever filmes prontos e exportar em 4K</h3>
+    <p>Seus resumos mensais e anuais ficam na biblioteca. Exporte grátis em 1080p ou escolha o Pro para 4K UHD sem marca-d'água.</p>
+    <ul><li>Biblioteca de filmes mensais e anuais</li><li>Exportação 1080p grátis / Pro 4K UHD sem marca-d'água</li><li>Os clipes originais permanecem intactos</li></ul>
   </div>
-</article>
+  <figure class="shot">
+    <div class="phone"><picture>
+  <source type="image/webp" srcset="/assets/shots/library-390.webp 390w, /assets/shots/library-520.webp 520w, /assets/shots/library-780.webp 780w" sizes="248px">
+  <img src="/assets/shots/library-780.jpg" width="780" height="1690" alt="Biblioteca do Cholog com vídeos mensais e anuais prontos para assistir." loading="lazy" decoding="async">
+</picture></div>
+    <figcaption>Assistir e compartilhar filmes pela biblioteca</figcaption>
+  </figure>
+</article></div>
     </div>
   </section>
 
   <section class="section section-surface" aria-labelledby="uses-title">
-    <div class="wrap">
-      <div class="section-head"><h2 id="uses-title">Usos comuns</h2></div>
-      <div class="uses"><article><h3>Vídeo do crescimento do bebê</h3><p>Salve 1 segundo do seu filho todo dia e crie um vídeo de crescimento.</p></article><article><h3>Diário do pet</h3><p>Registre o dia a dia do seu cachorro ou gato no calendário e junte os clipes depois.</p></article><article><h3>Vlog diário e viagem</h3><p>Registre viagens, datas a dois ou treinos sem editar um vídeo longo.</p></article><article><h3>Retrospectiva do ano</h3><p>No fim de um mês ou ano, junte os segundos salvos em um filme.</p></article></div>
+    <div class="wrap split">
+      <div class="section-head"><h2 id="uses-title">Usos mais comuns do Cholog</h2></div>
+      <div class="uses"><article><h3>Vídeo do crescimento do bebê</h3><p>Salve 1 segundo do seu bebê todo dia e monte o filme do primeiro ano.</p></article><article><h3>Diário do pet</h3><p>Registre seu cachorro ou gato no calendário de fotos e junte os momentos depois.</p></article><article><h3>Retrospectiva do ano e vlog diário</h3><p>Reúna 365 segundos sem edição pesada para sua retrospectiva ou Reel 9:16.</p></article><article><h3>Viagens e memórias de casal</h3><p>Guarde viagens e datas especiais com data na tela, notas curtas e música.</p></article><article><h3>Timelapse de treino e rotina</h3><p>Acompanhe academia, corrida ou metas dia a dia e veja a evolução em segundos.</p></article><article><h3>Diário de fotos sem textos longos</h3><p>Sem precisar escrever muito: uma foto e uma frase por dia bastam.</p></article></div>
     </div>
   </section>
 
@@ -328,40 +458,41 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="pricing-title">Plano grátis e preços do Cholog Pro</h2>
-        <p>Você pode gravar 1 segundo por dia e criar filmes de graça. O Pro adiciona vários projetos, mais clipes, exportação 4K e backup na nuvem.</p>
+        <p>Grave 1 segundo por dia, exporte em 1080p e faça backup ZIP de graça. Prefere evitar assinatura? O Cholog Pro também oferece compra única vitalícia.</p>
       </div>
       <div class="table-scroll">
         <table>
           <thead><tr><th scope="col">Recurso</th><th scope="col">Grátis</th><th scope="col" class="pro">Cholog Pro</th></tr></thead>
-          <tbody><tr><th scope="row">Clipes por dia</th><td>1</td><td class="pro">Vários</td></tr><tr><th scope="row">Projetos</th><td>Um diário</td><td class="pro">Vários projetos</td></tr><tr><th scope="row">Duração do clipe</th><td>1 segundo</td><td class="pro">De 0,5 a 3 segundos</td></tr><tr><th scope="row">Exportação</th><td>Juntar, salvar e compartilhar</td><td class="pro">Exportação 4K, sem marca-d'água</td></tr><tr><th scope="row">Backup</th><td>Exportar backup ZIP</td><td class="pro">Backup no iCloud e Google Drive</td></tr><tr><th scope="row">Anúncios</th><td>Banners e anúncio em tela cheia depois de juntar</td><td class="pro">Sem anúncios</td></tr></tbody>
+          <tbody><tr><th scope="row">Clipes por dia</th><td>1 clipe</td><td class="pro">Vários clipes</td></tr><tr><th scope="row">Projetos</th><td>1 diário</td><td class="pro">Ilimitados (bebê, pet, viagem)</td></tr><tr><th scope="row">Duração do clipe</th><td>1 segundo</td><td class="pro">De 0,5 a 3 segundos</td></tr><tr><th scope="row">Qualidade e marca-d'água</th><td>Exportação 1080p e compartilhar</td><td class="pro">4K UHD, sem marca-d'água</td></tr><tr><th scope="row">Música e data</th><td>3 trilhas BGM, 2 estilos de data</td><td class="pro">5 trilhas, música própria, 4 estilos</td></tr><tr><th scope="row">Backup e restauração</th><td>Backup local ZIP grátis</td><td class="pro">Backup no iCloud e Google Drive</td></tr><tr><th scope="row">Anúncios</th><td>Banners e tela cheia depois de juntar</td><td class="pro">Sem anúncios</td></tr></tbody>
         </table>
       </div>
-      <div class="plans"><div class="plan"><p class="name">Pro mensal</p><p class="price">$3.99</p><p class="note">Cobrança todo mês</p></div><div class="plan reco"><p class="name">Pro anual</p><p class="price">$24.99</p><p class="note">Cerca de $2.08 por mês</p></div><div class="plan"><p class="name">Pro vitalício</p><p class="price">$49.99</p><p class="note">Pagamento único</p></div></div>
-      <p class="fine">Na Coreia, os preços são ₩3,900, ₩24,000 e ₩49,000. O valor da loja pode mudar conforme o país e os impostos.</p>
+      <div class="plans"><div class="plan"><p class="name">Pro mensal</p><p class="price">$3.99</p><p class="note">Mensal · cancele quando quiser</p></div><div class="plan reco"><p class="name">Pro anual</p><p class="price">$24.99</p><p class="note">Cerca de $2.08/mês · Mais escolhido</p></div><div class="plan"><p class="name">Pro vitalício</p><p class="price">$49.99</p><p class="note">Pagamento único sem assinatura</p></div></div>
+      <p class="fine">Na Coreia, os preços são ₩3,900, ₩24,000 e ₩49,000. O valor pode variar conforme o país e os impostos.</p>
     </div>
   </section>
 
   <section class="section section-surface" aria-labelledby="privacy-title">
-    <div class="wrap">
+    <div class="wrap split">
       <div class="section-head">
-        <h2 id="privacy-title">Seus registros ficam no aparelho</h2>
+        <h2 id="privacy-title">Sem conta: seus registros ficam no aparelho</h2>
         <p>Veja a política de privacidade para mais detalhes. <a href="/privacy.html">Política de privacidade</a></p>
       </div>
-      <ul class="note-list"><li>Fotos, vídeos e notas ficam salvos no seu aparelho por padrão.</li><li>A exportação de backup ZIP é grátis.</li><li>O Pro pode fazer backup no iCloud ou Google Drive.</li><li>Inclui modo escuro, lembrete diário e widget na tela inicial.</li></ul>
+      <ul class="note-list"><li>Comece logo após instalar, sem precisar criar conta ou fazer login.</li><li>Fotos, vídeos e notas ficam salvos localmente no seu aparelho por padrão.</li><li>Troque de celular usando o backup ZIP grátis, ou ative iCloud e Google Drive no Pro.</li><li>Lembrete diário, widget na tela inicial, modo escuro e 8 idiomas no iOS e Android.</li></ul>
     </div>
   </section>
 
   <section class="section" id="faq" aria-labelledby="faq-title">
-    <div class="wrap">
+    <div class="wrap split">
       <div class="section-head"><h2 id="faq-title">Perguntas frequentes</h2></div>
-      <div class="faq"><details><summary>Como funciona um app de 1 segundo por dia?</summary><p>Todo dia você escolhe 1 segundo de uma foto ou vídeo, ou grava 1 segundo com a câmera. Depois junta um período em um filme.</p></details><details><summary>Posso criar um vídeo do crescimento do bebê?</summary><p>Sim. Salve 1 segundo do seu filho todo dia e junte um mês ou um ano em um vídeo de crescimento.</p></details><details><summary>Posso manter um diário do pet?</summary><p>Sim. Adicione fotos diárias do seu cachorro ou gato ao calendário e junte os dias que quiser.</p></details><details><summary>Como faço uma retrospectiva do ano?</summary><p>Abra a junção, escolha este ano ou um período próprio, adicione legendas e data, e salve ou compartilhe o filme.</p></details><details><summary>O Cholog é grátis?</summary><p>Sim. O plano grátis permite 1 clipe por dia e a criação de filmes. Ele mostra banners e um anúncio em tela cheia depois de juntar.</p></details><details><summary>Quanto custa o Cholog Pro?</summary><p>Nos EUA, o Pro custa $3.99 por mês, $24.99 por ano ou $49.99 vitalício. Na Coreia, os preços são ₩3,900, ₩24,000 e ₩49,000.</p></details><details><summary>Onde meus vídeos ficam salvos?</summary><p>Por padrão, eles ficam no seu aparelho. Você pode exportar um backup ZIP de graça. O Pro adiciona backup no iCloud ou Google Drive.</p></details><details><summary>Posso preencher um dia que esqueci?</summary><p>Sim. Abra uma data passada e adicione depois 1 segundo de uma foto ou vídeo.</p></details></div>
+      <div class="faq"><details><summary>Como funciona um app de 1 segundo por dia?</summary><p>Todo dia você grava 1 segundo com a câmera ou escolhe 1 segundo de uma foto ou vídeo. Depois junta um mês, um ano ou um período próprio em um único filme.</p></details><details><summary>Preciso criar conta ou fazer login?</summary><p>Não. O Cholog funciona sem cadastro. Seus registros ficam no aparelho; você só conecta iCloud ou Google Drive se ativar o backup na nuvem do Pro.</p></details><details><summary>Posso criar um vídeo do crescimento do bebê?</summary><p>Sim. Salve 1 segundo do seu filho todo dia e monte o resumo do mês ou do primeiro ano. No Pro, você pode criar um projeto separado para cada filho.</p></details><details><summary>Serve para diário de pet, viagens ou treinos?</summary><p>Sim. Muitas pessoas usam para registrar cachorro ou gato, viagens, datas de casal e timelapses de treino.</p></details><details><summary>Posso usar fotos já tiradas e preencher dias esquecidos?</summary><p>Sim. Fotos e vídeos funcionam, e qualquer data passada pode ser preenchida. No início, você pode preencher automaticamente os últimos 7, 14 ou 30 dias pela galeria.</p></details><details><summary>Dá para colocar música, data, legendas e escolher 9:16 ou 16:9?</summary><p>Sim. Adicione música integrada ou seu próprio áudio, ajuste o volume original, mostre data e notas como legenda e exporte em 9:16, 3:4, 1:1, 4:3 ou 16:9.</p></details><details><summary>O que está incluído no plano grátis?</summary><p>Inclui 1 clipe por dia, fotos e vídeos, exportação em 1080p, backup ZIP grátis, lembrete diário e widget. Exibe banners e um anúncio após juntar.</p></details><details><summary>Existe opção sem assinatura? Quanto custa o Cholog Pro?</summary><p>Sim. Além do mensal ($3.99) e anual ($24.99), o Pro vitalício custa $49.99 em pagamento único (₩3,900, ₩24,000 e ₩49,000 na Coreia).</p></details><details><summary>Como transfiro meus vídeos se trocar de celular?</summary><p>Exporte grátis um backup ZIP nas configurações e restaure no aparelho novo, ou use iCloud e Google Drive com o Pro.</p></details><details><summary>O Cholog funciona no iPhone (iOS) e no Android?</summary><p>Sim. Está disponível na App Store e no Google Play em 8 idiomas.</p></details></div>
     </div>
   </section>
 
-  <section class="cta" aria-labelledby="cta-title">
+  <section class="cta" id="download" aria-labelledby="cta-title">
     <div class="wrap">
+      <img src="/assets/icon-96.png" width="64" height="64" alt="">
       <h2 id="cta-title">Comece pelo segundo de hoje</h2>
-      <p>Baixe o Cholog na App Store e no Google Play.</p>
+      <p>Comece grátis seu diário privado de 1 segundo por dia sem criar conta no iOS e Android.</p>
       <div class="stores">
   <a class="store-btn" href="https://apps.apple.com/app/id6853110525"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6 0 0-2.5-1-2.5-3.8zM14.1 5.9c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg><span><small>Baixar na</small><strong>App Store</strong></span></a>
   <a class="store-btn" href="https://play.google.com/store/apps/details?id=app.cholog.diary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17c0 .5.3.9.7 1.1L14.6 12 4.7 2.4C4.3 2.6 4 3 4 3.5z" fill="#34C77B"/><path d="M17.8 8.9 14.6 12l3.2 3.1 3-1.7c1-.6 1-1.9 0-2.5l-3-1.7z" fill="#F5C542"/><path d="M4.7 2.4 14.6 12l3.2-3.1L6.6 1.9c-.7-.4-1.4-.2-1.9.5z" fill="#E5534B"/><path d="m4.7 21.6 9.9-9.6 3.2 3.1-11.2 7c-.7.4-1.4.2-1.9-.5z" fill="#4C8DF6"/></svg><span><small>Disponível no</small><strong>Google Play</strong></span></a>

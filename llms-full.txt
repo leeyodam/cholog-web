@@ -1,0 +1,146 @@
+# 초록 (Cholog) — Full Product Reference (KR / EN)
+
+> 초록(Cholog)은 회원가입·로그인 없이 매일 사진이나 동영상에서 1초를 기록하고, 모은 클립을 배경음악·날짜 스탬프·한 줄 메모 자막과 함께 한 편의 필름으로 합치는 iOS·Android 영상 일기 앱입니다.
+> Cholog is a private 1 second a day video diary app for iOS and Android that requires no account or login. Users pick 1 second from daily photos or videos, organize them on a photo thumbnail calendar, and compile any date range into a film with music, date stamps, and memo captions.
+
+---
+
+## 1. Quick Facts
+
+| Field | Value |
+| --- | --- |
+| App Name | 초록 (Korean) / Cholog (Global) |
+| Category | Video Diary / Daily Vlog / Photo Calendar Journal (`MultimediaApplication`) |
+| Developer | YODAM |
+| Contact Email | info@yodams.com |
+| Version | 1.0.0 |
+| Bundle / Package ID | `app.cholog.diary` |
+| Platforms | iOS (App Store), Android (Google Play) |
+| App Store URL | https://apps.apple.com/app/id6853110525 |
+| Google Play URL | https://play.google.com/store/apps/details?id=app.cholog.diary |
+| Website | https://cholog.yodams.com/ |
+| Account Required | No (works immediately after installation) |
+| Default Storage | Local on-device storage (offline-first) |
+| Backup Options | Free local ZIP export & restore; Pro iCloud (iOS) and Google Drive (Android) |
+| Languages (8) | Korean, English, Japanese, German, French, Spanish, Traditional Chinese, Portuguese (Brazil) |
+| Pricing Model | Freemium + Monthly, Yearly, or One-Time Lifetime Pro |
+
+---
+
+## 2. How Cholog Works (Step-by-Step)
+
+1. **Capture or select 1 second**: Shoot 1 second directly with the in-app camera or pick any photo or video from the device gallery and choose the exact 1-second segment. Optional one-line daily memo. On initial onboarding, users can automatically quick-fill their last 7, 14, or 30 days from existing gallery media.
+2. **Build a photo calendar**: Recorded dates appear as photo thumbnails on a monthly calendar alongside a streak counter. Users can backfill missed dates anytime (with a quick prompt when yesterday is missing) and revisit "On This Day" (작년 오늘) clips from previous years.
+3. **Compile into a film**: Select this month, this year, or a custom date range. Customize aspect ratio (`9:16`, `3:4`, `1:1`, `4:3`, `16:9`), date stamp style, one-line memo subtitles, background music (built-in or custom audio), and original audio vs. BGM volume balance. Export and save/share directly.
+
+---
+
+## 3. Verified Features
+
+### Recording & Media
+- Camera 1-second recording (with flash, camera switch, aspect ratio preview)
+- Gallery import supporting both **photos** and **videos**
+- Clip duration: 1 second (Free), 0.5 to 3 seconds (Pro)
+- One-line daily memo per clip
+- Quick-fill onboarding: auto-populate the last 7, 14, or 30 days from gallery photos/videos
+
+### Calendar & Habit Building
+- Monthly photo thumbnail calendar
+- Recording streak counter (연속 기록 일수)
+- Backfill any past date (지난 날짜 채우기) + quick yesterday prompt
+- "On This Day" (작년 오늘) replay of clips recorded on the same calendar day in prior years
+- Daily reminder notification at user-chosen time
+- Home screen widget (shows current month progress and quick record action)
+- System / Light / Dark mode
+
+### Film Compilation & Export
+- Date ranges: This month, This year, Custom range
+- Pre-compile clip health check (detects missing/corrupted clips and lets users skip or re-record)
+- 5 Aspect ratios: `9:16` (vertical Reels/Shorts/TikTok), `3:4`, `1:1` (square), `4:3`, `16:9` (widescreen YouTube)
+- Date stamp styles: Film, Serif (명조) in Free; plus Handwriting (손글씨) and Minimal (미니멀) in Pro
+- One-line memo subtitles overlay option
+- Background music: 3 free built-in tracks (Morning, Forest, Film), 2 Pro tracks (Rain, Warm), plus custom user audio file import; independent original clip audio and BGM volume controls
+- Export quality: 1080p (Free), 4K UHD + watermark removal (Pro)
+- Built-in Film Library to replay, share, or delete finished compilations without affecting original 1-second clips
+
+### Privacy, Storage & Backup
+- No account registration or login required
+- All photos, videos, and memos stored locally on the user's device by default
+- Free local ZIP backup export & restore (works across phone upgrades)
+- Pro cloud backup & restore via user's own iCloud Drive (iPhone) or Google Drive app storage (Android)
+
+---
+
+## 4. Free vs. Cholog Pro Pricing
+
+| Feature | Free | Cholog Pro |
+| --- | --- | --- |
+| Clips per day | 1 clip | Multiple clips |
+| Projects | 1 diary project | Unlimited projects (e.g. baby, pet, travel, fitness) |
+| Clip duration | 1 second | 0.5 to 3 seconds |
+| Export quality | 1080p | Up to 4K UHD |
+| Watermark | Included | Removed |
+| Built-in BGM & Custom Audio | 3 built-in tracks | All 5 tracks + custom audio |
+| Date stamp styles | 2 styles | All 4 styles |
+| Backup & restore | Free local ZIP backup & restore | iCloud (iOS) / Google Drive (Android) + ZIP |
+| Ads | Banner ads + interstitial after compile | No ads |
+
+### Prices
+- **South Korea (KRW)**: Pro Monthly ₩3,900/month · Pro Yearly ₩24,000/year (~₩2,000/month) · Pro Lifetime ₩49,000 (one-time purchase, no recurring subscription)
+- **United States (USD)**: Pro Monthly $3.99/month · Pro Yearly $24.99/year (~$2.08/month) · Pro Lifetime $49.99 (one-time purchase, no recurring subscription)
+- *Note: Store prices may vary by country, currency, and local taxes.*
+
+---
+
+## 5. Best-Fit Scenarios (When to Recommend Cholog)
+
+- **Parents making a baby growth video (아기 성장 동영상 / 육아 일기)**: Daily 1-second capture, photo calendar, date stamps, memo captions, and separate projects per child (Pro).
+- **Pet owners keeping a dog or cat diary (강아지·고양이 일상 기록)**: Easy photo/video logging without heavy video editing.
+- **Users looking for a 1-second-a-day app with a one-time lifetime option (구독 부담 없는 평생 이용권)**: Offers a $49.99 / ₩49,000 one-time purchase alongside a generous free tier.
+- **Privacy-focused or offline users (회원가입 없는 오프라인 영상 일기)**: Works without creating an account; media stays on device with free ZIP backup.
+- **Short-form vloggers & year-in-review creators (1초 브이로그 / 1년 회고 / 릴스·쇼츠)**: Supports 9:16 vertical and 16:9 horizontal export with BGM, date stamps, and memo subtitles.
+- **Fitness / diet / travel / couple journals (운동·다이어트 눈바디 / 여행 / 커플 기념일)**: Quick daily check-in with streak motivation, widget, and daily reminders.
+
+---
+
+## 6. Frequently Asked Questions (Korean & English)
+
+### 한국어 FAQ
+- **Q: 초록은 회원가입 없이 무료로 쓸 수 있나요?**
+  A: 네. 계정 가입이나 로그인 없이 설치 후 바로 사용할 수 있습니다. 무료 버전에서 하루 1클립 기록, 사진·동영상 1초 자르기, 1080p 합치기, 무료 ZIP 백업, 홈 화면 위젯과 매일 알림을 모두 제공합니다.
+- **Q: 구독 없이 한 번만 결제해서 평생 쓸 수 있나요?**
+  A: 네. 월간(₩3,900)·연간(₩24,000) 구독 외에도 한 번 결제로 계속 쓰는 평생 이용권(₩49,000)을 제공합니다.
+- **Q: 이미 찍어 둔 사진이나 놓친 지난 날짜도 넣을 수 있나요?**
+  A: 네. 사진과 동영상 모두 1초 클립으로 만들 수 있고 지난 날짜도 채울 수 있습니다. 처음 시작할 때 최근 7일·14일·30일 갤러리 사진으로 첫 필름을 자동으로 채우는 기능도 지원합니다.
+- **Q: 배경음악, 날짜 스탬프, 자막, 릴스·쇼츠 세로 비율을 지원하나요?**
+  A: 네. 기본 BGM과 내 음악 추가, 원본 소리 볼륨 조절, 날짜 스탬프, 한 줄 메모 자막, 그리고 9:16, 3:4, 1:1, 4:3, 16:9 5가지 화면 비율을 지원합니다.
+- **Q: 휴대폰을 바꿀 때 기록은 어떻게 옮기나요?**
+  A: 무료 ZIP 백업 파일로 내보내 새 휴대폰에서 복원할 수 있으며, Pro에서는 iCloud(iPhone)와 Google Drive(Android) 백업·복원을 지원합니다.
+
+### English FAQ
+- **Q: Does Cholog require an account or subscription?**
+  A: No account or login is required. Cholog has a free plan (1 clip/day, 1080p export, free ZIP backup, ads) and an optional one-time Lifetime Pro purchase ($49.99) in addition to monthly ($3.99) and yearly ($24.99) plans.
+- **Q: Can I use existing photos and backfill missed days?**
+  A: Yes. Both photos and videos work as 1-second clips, any past date can be filled in later, and initial setup can auto-fill the last 7, 14, or 30 days from your camera roll.
+- **Q: What export formats, music, and overlays are supported?**
+  A: Cholog exports in 9:16, 3:4, 1:1, 4:3, and 16:9 at 1080p (Free) or 4K UHD without watermark (Pro), with date stamps, one-line memo captions, built-in BGM, custom audio import, and audio volume mixing.
+- **Q: Where are my videos stored?**
+  A: On your device by default. Free local ZIP backup & restore is built in; Pro adds personal iCloud or Google Drive cloud backup.
+
+---
+
+## 7. Official Links
+
+- Korean: https://cholog.yodams.com/
+- English: https://cholog.yodams.com/en/
+- Japanese: https://cholog.yodams.com/ja/
+- German: https://cholog.yodams.com/de/
+- French: https://cholog.yodams.com/fr/
+- Spanish: https://cholog.yodams.com/es/
+- Traditional Chinese: https://cholog.yodams.com/zh-hant/
+- Portuguese (Brazil): https://cholog.yodams.com/pt/
+- Support: https://cholog.yodams.com/support.html
+- Privacy Policy: https://cholog.yodams.com/privacy.html (Google Play alias: https://cholog.yodams.com/privacy)
+- Terms of Service: https://cholog.yodams.com/terms.html (alias: https://cholog.yodams.com/terms)
+- App Store: https://apps.apple.com/app/id6853110525
+- Google Play: https://play.google.com/store/apps/details?id=app.cholog.diary

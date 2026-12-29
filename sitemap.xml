@@ -105,7 +105,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cholog.yodams.com/"/>
   </url>
   <url>
-    <loc>https://cholog.yodams.com/privacy</loc>
+    <loc>https://cholog.yodams.com/support.html</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
@@ -113,19 +113,7 @@
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
-    <loc>https://cholog.yodams.com/terms</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
     <loc>https://cholog.yodams.com/terms.html</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://cholog.yodams.com/support.html</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://cholog.yodams.com/app-ads.txt</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>

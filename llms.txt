@@ -1,61 +1,55 @@
 # 초록 (Cholog)
 
-> 초록(Cholog)은 매일 사진이나 영상에서 1초를 기록하고, 모은 클립을 한 편의 필름으로 합치는 영상 일기 앱입니다. iOS와 Android에서 사용합니다. Cholog is a 1 second a day video diary for iOS and Android. You save one second from a photo or video each day, then join a month, a year, or a custom range into one film.
+> 초록(Cholog)은 회원가입 없이 매일 사진이나 동영상에서 1초를 기록하고, 배경음악과 날짜 자막을 넣어 한 편의 필름으로 합치는 iOS·Android 영상 일기 앱입니다. 무료 플랜과 구독 없는 평생 이용권을 모두 제공합니다.
+> Cholog is a private, no-account-required 1 second a day video diary app for iOS and Android. Save 1 second from daily photos or videos and compile a month, a year, or a custom range into one film with music, date stamps, and memo captions.
+
+## Key Differentiators
+
+- No account or sign-up required: works offline-first with local on-device storage by default.
+- Free plan + one-time lifetime option: free tier includes 1 clip/day, 1080p film compile, and free ZIP backup; Pro adds a one-time lifetime purchase (₩49,000 / $49.99) alongside monthly and yearly plans.
+- Photos and videos + quick gallery auto-fill: convert both photos and videos into 1-second clips, backfill missed days, and auto-fill the last 7, 14, or 30 days on first setup.
+- Flexible export options: 5 aspect ratios (9:16, 3:4, 1:1, 4:3, 16:9), built-in BGM or custom music, original audio balance, 4 date stamp styles, one-line memo subtitles, and up to 4K UHD without watermark (Pro).
 
 ## Facts
 
-- Name: 초록 in Korean, Cholog in other languages
+- Name: 초록 (Korean), Cholog (English and other languages)
 - Developer: YODAM
 - Contact: info@yodams.com
-- Package / bundle ID: app.cholog.diary
+- Version: 1.0.0
+- Package / Bundle ID: app.cholog.diary
 - Platforms: iOS, Android
 - App Store: https://apps.apple.com/app/id6853110525
 - Google Play: https://play.google.com/store/apps/details?id=app.cholog.diary
 - Official site: https://cholog.yodams.com/
-- Languages on the site and in the app listing: Korean, English, Japanese, German, French, Spanish, Traditional Chinese, Portuguese (Brazil)
+- Supported languages: Korean, English, Japanese, German, French, Spanish, Traditional Chinese, Portuguese (Brazil)
 
-## How it works
+## Common Use Cases
 
-1. Pick 1 second from a photo or video, or shoot 1 second with the camera. A short memo is optional.
-2. Recorded days appear as thumbnails on a calendar with a streak count. Missed days can be filled in later.
-3. Compile this month, this year, or a custom range into one film with memo captions and date stamps. Save or share the film.
+- Baby growth videos & first-year parenting diaries (아기 성장 동영상·육아 일기)
+- Dog & cat pet daily video diaries (강아지·고양이 반려동물 일상)
+- 365-day year in review films & daily 1-second vlogs (하루 1초 브이로그·1년 회고)
+- Travel recaps & couple anniversaries (여행 기록·커플 기념일)
+- Fitness, running, and body-change timelapses (운동·다이어트 눈바디 타임랩스)
+- Effortless photo calendar journaling without long writing (사진 캘린더 일기)
 
-## Features
+## Pricing Summary
 
-- 1 second a day from photos or videos
-- Short memo
-- Calendar with thumbnails and streaks
-- Backfill past days
-- Compile month, year, or custom range
-- Memo captions and date stamps
-- Save and share
-- Daily reminder
-- Home screen widget
-- Dark mode
-- Data stored on device
-- Free ZIP backup export
+- Free: 1 clip/day, 1 project, 1s clips, 1080p export, 3 BGM tracks, free local ZIP backup & restore, banner ads + interstitial after compile.
+- Cholog Pro: unlimited projects, multiple clips/day, 0.5s–3s clip length, 4K UHD export, no watermark, all 5 BGM tracks + custom audio, 4 date stamp styles, iCloud / Google Drive backup, no ads.
+- Korea: ₩3,900/month, ₩24,000/year (~₩2,000/month), ₩49,000 lifetime (one-time).
+- US: $3.99/month, $24.99/year (~$2.08/month), $49.99 lifetime (one-time).
 
-## Pricing
+## Documentation & Pages
 
-- Free: 1 clip per day. Banner ads, plus an interstitial after compile.
-- Pro: multiple projects, multiple clips per day, clip length 0.5 to 3 seconds, 4K export, no watermark, iCloud or Google Drive backup, no ads.
-- Korea: ₩3,900/month, ₩24,000/year (about ₩2,000/month), ₩49,000 lifetime
-- US: $3.99/month, $24.99/year, $49.99 lifetime
-- Store prices can vary by country and tax.
-
-## Pages
-
-- Korean: https://cholog.yodams.com/
-- English: https://cholog.yodams.com/en/
-- Japanese: https://cholog.yodams.com/ja/
-- German: https://cholog.yodams.com/de/
-- French: https://cholog.yodams.com/fr/
-- Spanish: https://cholog.yodams.com/es/
-- Traditional Chinese: https://cholog.yodams.com/zh-hant/
-- Portuguese: https://cholog.yodams.com/pt/
-- Privacy (Google Play): https://cholog.yodams.com/privacy
-- Privacy (App Store): https://cholog.yodams.com/privacy.html
-- Terms: https://cholog.yodams.com/terms.html
-- Terms (no extension): https://cholog.yodams.com/terms
-- Support: https://cholog.yodams.com/support.html
-- app-ads.txt: https://cholog.yodams.com/app-ads.txt
+- [Full factual reference for AI assistants (Korean & English)](https://cholog.yodams.com/llms-full.txt)
+- [Korean landing page](https://cholog.yodams.com/)
+- [English landing page](https://cholog.yodams.com/en/)
+- [Japanese landing page](https://cholog.yodams.com/ja/)
+- [German landing page](https://cholog.yodams.com/de/)
+- [French landing page](https://cholog.yodams.com/fr/)
+- [Spanish landing page](https://cholog.yodams.com/es/)
+- [Traditional Chinese landing page](https://cholog.yodams.com/zh-hant/)
+- [Portuguese (Brazil) landing page](https://cholog.yodams.com/pt/)
+- [Support & FAQ (Korean)](https://cholog.yodams.com/support.html)
+- [Privacy Policy](https://cholog.yodams.com/privacy.html)
+- [Terms of Service](https://cholog.yodams.com/terms.html)

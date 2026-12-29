@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://cholog.yodams.com/sitemap.xml
+# LLM reference: https://cholog.yodams.com/llms.txt
