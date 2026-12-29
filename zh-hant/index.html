@@ -3,16 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cholog — 每天一秒的影片日記 App</title>
-<meta name="description" content="每天從照片或影片中記錄一秒。把一個月、一年累積的一秒合併成一部影片，隨時回看。很適合用每天一秒的縮時影片，記錄孩子的成長或日常生活。">
-<meta name="theme-color" content="#FFFFFF">
+<title>每天一秒影片日記 App | Cholog 日常 Vlog</title>
+<meta name="description" content="Cholog 是每天記錄一秒的影片日記 App。從照片或影片挑出一秒，再把一個月或一年串成寶寶成長影片、寵物日常或年度回顧。">
+<meta name="theme-color" content="#f7f8f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101412" media="(prefers-color-scheme: dark)">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
 <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="canonical" href="https://cholog.yodams.com/zh-hant/">
-<meta name="keywords" content="每天一秒 影片日記, 一日一秒, 每日影片日記 App, 1 Second Everyday 替代, 育兒縮時影片">
 <link rel="alternate" hreflang="ko" href="https://cholog.yodams.com/">
 <link rel="alternate" hreflang="en" href="https://cholog.yodams.com/en/">
 <link rel="alternate" hreflang="ja" href="https://cholog.yodams.com/ja/">
@@ -24,13 +23,13 @@
 <link rel="alternate" hreflang="x-default" href="https://cholog.yodams.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cholog">
-<meta property="og:title" content="Cholog — 每天一秒的影片日記 App">
-<meta property="og:description" content="每天從照片或影片中記錄一秒。把一個月、一年累積的一秒合併成一部影片，隨時回看。很適合用每天一秒的縮時影片，記錄孩子的成長或日常生活。">
+<meta property="og:title" content="每天一秒影片日記 App | Cholog 日常 Vlog">
+<meta property="og:description" content="Cholog 是每天記錄一秒的影片日記 App。從照片或影片挑出一秒，再把一個月或一年串成寶寶成長影片、寵物日常或年度回顧。">
 <meta property="og:url" content="https://cholog.yodams.com/zh-hant/">
 <meta property="og:image" content="https://cholog.yodams.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Cholog — 每天一秒的影片日記 App">
+<meta property="og:image:alt" content="Cholog 照片日曆畫面與每天一秒影片日記">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="en_US">
@@ -40,33 +39,29 @@
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:locale:alternate" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Cholog — 每天一秒的影片日記 App">
-<meta name="twitter:description" content="每天從照片或影片中記錄一秒。把一個月、一年累積的一秒合併成一部影片，隨時回看。很適合用每天一秒的縮時影片，記錄孩子的成長或日常生活。">
+<meta name="twitter:title" content="每天一秒影片日記 App | Cholog 日常 Vlog">
+<meta name="twitter:description" content="Cholog 是每天記錄一秒的影片日記 App。從照片或影片挑出一秒，再把一個月或一年串成寶寶成長影片、寵物日常或年度回顧。">
 <meta name="twitter:image" content="https://cholog.yodams.com/assets/og-image.png">
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<meta name="twitter:image:alt" content="Cholog 照片日曆畫面與每天一秒影片日記">
+<link rel="preload" as="image" type="image/webp" imagesrcset="/assets/shots/calendar-390.webp 390w, /assets/shots/calendar-520.webp 520w, /assets/shots/calendar-780.webp 780w" imagesizes="(max-width: 640px) calc(min(280px, 72vw) - 16px), 264px" fetchpriority="high">
+<link rel="preload" href="/styles.css" as="style">
 <link rel="stylesheet" href="/styles.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebSite",
-      "@id": "https://cholog.yodams.com/#website",
-      "url": "https://cholog.yodams.com/zh-hant/",
-      "name": "Cholog",
-      "inLanguage": "zh-Hant"
+      "@type": "Organization",
+      "@id": "https://cholog.yodams.com/#org",
+      "name": "YODAM",
+      "email": "info@yodams.com",
+      "url": "https://cholog.yodams.com/"
     },
     {
-      "@type": "SoftwareApplication",
-      "@id": "https://cholog.yodams.com/#app",
-      "name": "Cholog",
-      "alternateName": "초록",
-      "description": "每天從照片或影片中記錄一秒。把一個月、一年累積的一秒合併成一部影片，隨時回看。很適合用每天一秒的縮時影片，記錄孩子的成長或日常生活。",
-      "url": "https://cholog.yodams.com/zh-hant/",
-      "image": "https://cholog.yodams.com/assets/icon-512.png",
-      "applicationCategory": "MultimediaApplication",
-      "operatingSystem": "Android, iOS",
+      "@type": "WebSite",
+      "@id": "https://cholog.yodams.com/#website",
+      "url": "https://cholog.yodams.com/",
+      "name": "초록 (Cholog)",
       "inLanguage": [
         "ko",
         "en",
@@ -75,51 +70,68 @@
         "fr",
         "es",
         "zh-Hant",
-        "pt"
+        "pt-BR"
       ],
-      "featureList": [
-        "每天記錄一秒",
-        "自動合併一秒影片",
-        "日曆與過去的今天",
-        "日期標示、5 種背景音樂、備註字幕",
-        "免費：匯出和還原本機 ZIP 備份",
-        "Pro：Google Drive（Android）、iCloud（iPhone）自動備份與還原"
+      "publisher": {
+        "@id": "https://cholog.yodams.com/#org"
+      }
+    },
+    {
+      "@type": [
+        "MobileApplication",
+        "SoftwareApplication"
+      ],
+      "@id": "https://cholog.yodams.com/#app",
+      "name": "Cholog",
+      "alternateName": "초록",
+      "description": "每天記錄一秒，並把每日片段合成一部影片的影片日記 App。",
+      "url": "https://cholog.yodams.com/zh-hant/",
+      "image": "https://cholog.yodams.com/assets/icon-512.png",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "iOS, Android",
+      "inLanguage": [
+        "ko",
+        "en",
+        "ja",
+        "de",
+        "fr",
+        "es",
+        "zh-Hant",
+        "pt-BR"
+      ],
+      "installUrl": [
+        "https://apps.apple.com/app/id6853110525",
+        "https://play.google.com/store/apps/details?id=app.cholog.diary"
       ],
       "offers": [
         {
           "@type": "Offer",
           "name": "免費",
           "price": "0",
-          "priceCurrency": "KRW",
-          "description": "專案: 1 個; 每天的一秒片段: 1; 1080p; ZIP"
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/OnlineOnly"
         },
         {
           "@type": "Offer",
           "name": "Pro 月訂閱",
-          "price": "3900",
-          "priceCurrency": "KRW",
-          "description": "每月自動續訂"
+          "price": "3.99",
+          "priceCurrency": "USD"
         },
         {
           "@type": "Offer",
           "name": "Pro 年訂閱",
-          "price": "24000",
-          "priceCurrency": "KRW",
-          "description": "每年自動續訂"
+          "price": "24.99",
+          "priceCurrency": "USD"
         },
         {
           "@type": "Offer",
           "name": "Pro 永久",
-          "price": "49000",
-          "priceCurrency": "KRW",
-          "description": "一次付費，持續使用"
+          "price": "49.99",
+          "priceCurrency": "USD"
         }
       ],
       "publisher": {
-        "@type": "Organization",
-        "name": "YODAM",
-        "email": "info@yodams.com",
-        "url": "https://cholog.yodams.com/"
+        "@id": "https://cholog.yodams.com/#org"
       }
     },
     {
@@ -129,58 +141,66 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "每天一秒的影片日記 Cholog 要怎麼使用？",
+          "name": "每天一秒影片日記 App 要怎麼用？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "每天從相簿選擇當天的照片或影片，選出一秒片段，或直接用相機拍攝一秒。累積一些紀錄後，選擇期間就能合併成一部影片。"
+            "text": "每天從照片或影片選一秒，或用相機拍一秒。累積之後，再選期間合成一部影片。"
           }
         },
         {
           "@type": "Question",
-          "name": "Cholog 免費版可以使用哪些功能？",
+          "name": "可以做寶寶成長影片嗎？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "免費版可使用 1 個專案、每天 1 個一秒片段、1080p 影片合併，以及本機 ZIP 備份的匯出和還原。Pro 月訂閱為 3,900 韓元，年訂閱為 24,000 韓元，永久使用為 49,000 韓元。"
+            "text": "可以。每天留下孩子的一秒，就能把一個月或一年合成成長影片。"
           }
         },
         {
           "@type": "Question",
-          "name": "我的影片和照片會儲存在開發者的伺服器上嗎？",
+          "name": "可以記錄寵物日常嗎？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "不會。記錄的一秒片段和影片預設儲存在手機上。開啟備份後，會儲存在你自己的 Google Drive 或 iCloud，開發者無法存取這些內容。"
+            "text": "可以。把狗狗或貓咪的每日照片放進日曆，再合併想要的日期。"
           }
         },
         {
           "@type": "Question",
-          "name": "換手機時可以轉移紀錄嗎？",
+          "name": "年度回顧影片怎麼做？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "可以。你可以免費匯出本機 ZIP 備份，並在新手機上還原。使用 Pro 也能從 Google Drive（Android）或 iCloud（iPhone）備份還原。"
+            "text": "打開合併，選擇今年或自訂期間，加上備註字幕和日期，再儲存或分享。"
           }
         },
         {
           "@type": "Question",
-          "name": "可以重看去年今天的影片嗎？",
+          "name": "Cholog 免費嗎？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "可以。在日曆上點選日期，就能依年份重看過去同一天記錄的一秒影片。"
+            "text": "可以。免費版每天可記錄 1 段並合成影片。免費版會顯示橫幅廣告，合併後會出現全螢幕廣告。"
           }
         },
         {
           "@type": "Question",
-          "name": "如何取消 Cholog Pro 訂閱？",
+          "name": "Cholog Pro 多少錢？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Android 可在 Google Play 商店的訂閱選單中取消，iPhone 可在「設定」的訂閱項目中取消。詳細步驟請參閱： 支援頁面。"
+            "text": "美國價格為每月 $3.99、每年 $24.99、永久 $49.99。韓國價格為每月 3,900 韓元、每年 24,000 韓元、永久 49,000 韓元。"
           }
         },
         {
           "@type": "Question",
-          "name": "Cholog 可以當作 1 Second Everyday 的替代 App 嗎？",
+          "name": "影片存在哪裡？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "可以。Cholog 讓你每天記錄一秒，並將片段合併成一部影片。照片和影片都能使用，不需註冊，紀錄會儲存在你的裝置上。"
+            "text": "預設存在你的裝置上。可免費匯出 ZIP 備份。Pro 可備份到 iCloud 或 Google Drive。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "漏掉的日期可以之後補上嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。打開過去的日期，之後再從照片或影片補上一秒。"
           }
         }
       ]
@@ -193,195 +213,174 @@
 <a class="skip-link" href="#main">跳到主要內容</a>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="/zh-hant/" aria-label="Cholog 首頁"><img src="/assets/icon.svg" width="38" height="38" alt="">Cholog</a>
+    <a class="brand" href="/zh-hant/"><img src="/assets/icon-96.png" width="40" height="40" alt="">Cholog</a>
     <nav class="nav" aria-label="主要選單">
-      <a href="#features">功能</a>
-      <a href="#pricing">價格</a>
-      <a href="#faq">FAQ</a>
-      <a href="/support.html" hreflang="ko">支援</a>
+      <div class="nav-links"><a href="#features">功能</a><a href="#pricing">價格</a><a href="#faq">常見問題</a><a href="/support.html">支援</a></div>
+      <details class="lang">
+  <summary aria-label="語言: 繁體中文">繁體中文</summary>
+  <div class="lang-menu"><a href="/" lang="ko" hreflang="ko">한국어</a><a href="/en/" lang="en" hreflang="en">English</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/fr/" lang="fr" hreflang="fr">Français</a><a href="/es/" lang="es" hreflang="es">Español</a><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a><a href="/pt/" lang="pt-BR" hreflang="pt">Português</a></div>
+</details>
+      <details class="menu">
+        <summary aria-label="選單">選單</summary>
+        <div class="menu-panel"><a href="#features">功能</a><a href="#pricing">價格</a><a href="#faq">常見問題</a><a href="/support.html">支援</a></div>
+      </details>
     </nav>
   </div>
-<nav class="language-switcher wrap" aria-label="語言"><span>語言</span><a href="/" lang="ko" hreflang="ko">한국어</a><a href="/en/" lang="en" hreflang="en">English</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/fr/" lang="fr" hreflang="fr">Français</a><a href="/es/" lang="es" hreflang="es">Español</a><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a><a href="/pt/" lang="pt" hreflang="pt">Português (Brasil)</a></nav>
 </header>
-
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap hero-grid">
-      <div>
-        <h1 id="hero-title">每天一秒的影片日記，<br><em>Cholog</em></h1>
-        <p class="lead">每天從照片或影片中記錄一秒。把一個月、一年累積的一秒合併成一部影片，隨時回看。很適合用每天一秒的縮時影片，記錄孩子的成長或日常生活。</p>
-        <div class="stores" aria-label="商店推出狀態">
-          <div class="store-badge" role="img" aria-label="Google Play 即將推出">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17c0 .5.3.9.7 1.1L14.6 12 4.7 2.4C4.3 2.6 4 3 4 3.5z" fill="#34C77B"/><path d="M17.8 8.9 14.6 12l3.2 3.1 3-1.7c1-.6 1-1.9 0-2.5l-3-1.7z" fill="#F5C542"/><path d="M4.7 2.4 14.6 12l3.2-3.1L6.6 1.9c-.7-.4-1.4-.2-1.9.5z" fill="#E5534B"/><path d="m4.7 21.6 9.9-9.6 3.2 3.1-11.2 7c-.7.4-1.4.2-1.9-.5z" fill="#4C8DF6"/></svg>
-            <span><small>Google Play</small><strong>即將推出</strong></span>
-          </div>
-          <div class="store-badge" role="img" aria-label="App Store 即將推出">
-            <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6 0 0-2.5-1-2.5-3.8zM14.1 5.9c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg>
-            <span><small>App Store</small><strong>即將推出</strong></span>
-          </div>
-        </div>
-        <p class="hero-note">正在準備推出 Android 和 iPhone 版本。</p>
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1 id="hero-title">每天一秒影片日記 App</h1>
+        <p class="lead">每天從照片或影片選一秒留下來，再把累積的紀錄串成一部影片。</p>
+        <div class="stores">
+  <a class="store-btn" href="https://apps.apple.com/app/id6853110525"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6 0 0-2.5-1-2.5-3.8zM14.1 5.9c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg><span><small>下載</small><strong>App Store</strong></span></a>
+  <a class="store-btn" href="https://play.google.com/store/apps/details?id=app.cholog.diary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17c0 .5.3.9.7 1.1L14.6 12 4.7 2.4C4.3 2.6 4 3 4 3.5z" fill="#34C77B"/><path d="M17.8 8.9 14.6 12l3.2 3.1 3-1.7c1-.6 1-1.9 0-2.5l-3-1.7z" fill="#F5C542"/><path d="M4.7 2.4 14.6 12l3.2-3.1L6.6 1.9c-.7-.4-1.4-.2-1.9.5z" fill="#E5534B"/><path d="m4.7 21.6 9.9-9.6 3.2 3.1-11.2 7c-.7.4-1.4.2-1.9-.5z" fill="#4C8DF6"/></svg><span><small>下載</small><strong>Google Play</strong></span></a>
+</div>
       </div>
-
-      <div class="film" role="img" aria-label="依日期排列、像底片一樣串連的一秒片段">
-        <div class="film-row">
-          <div class="sprockets" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <div class="frames" aria-hidden="true">
-            <div class="frame"><svg viewBox="0 0 320 180" preserveAspectRatio="none"><rect width="320" height="180" fill="#B9D6C1"/><circle cx="262" cy="44" r="20" fill="#F6F1D8"/><path d="M0 180 110 70l70 60 50-40 90 90z" fill="#7FB08E"/></svg><span class="stamp">2026.12.21</span></div>
-            <div class="frame"><svg viewBox="0 0 320 180" preserveAspectRatio="none"><rect width="320" height="180" fill="#8FBE9C"/><circle cx="60" cy="46" r="18" fill="#F6F1D8"/><path d="M0 180 90 90l60 50 60-70 110 110z" fill="#4E8C63"/></svg><span class="stamp">2026.12.22</span></div>
-            <div class="frame"><svg viewBox="0 0 320 180" preserveAspectRatio="none"><rect width="320" height="180" fill="#5E9E73"/><circle cx="250" cy="40" r="16" fill="#F6F1D8"/><path d="M0 180 120 80l60 50 70-60 70 110z" fill="#2F7049"/></svg><span class="stamp">2026.12.23</span></div>
-            <div class="frame"><svg viewBox="0 0 320 180" preserveAspectRatio="none"><rect width="320" height="180" fill="#2F7A4C"/><circle cx="70" cy="44" r="16" fill="#F6F1D8"/><path d="M0 180 100 90l70 50 60-50 90 90z" fill="#15512F"/></svg><span class="stamp">2026.12.24</span></div>
-          </div>
-          <div class="sprockets" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        </div>
-        <div class="film-caption" aria-hidden="true"><span>1 秒 × 4 天</span><span>合併成影片</span></div>
-      </div>
+      <figure class="hero-visual">
+        <div class="phone"><picture>
+  <source type="image/webp" srcset="/assets/shots/calendar-390.webp 390w, /assets/shots/calendar-520.webp 520w, /assets/shots/calendar-780.webp 780w" sizes="(max-width: 640px) calc(min(280px, 72vw) - 16px), 264px">
+  <img src="/assets/shots/calendar-780.jpg" width="780" height="1690" alt="Cholog 日曆，已記錄的日期有照片縮圖，並顯示連續記錄天數。" fetchpriority="high">
+</picture></div>
+        <figcaption>已記錄日期會以縮圖顯示的 Cholog 日曆畫面</figcaption>
+      </figure>
     </div>
   </section>
 
   <section class="section section-surface" aria-labelledby="how-title">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="how-title">如何每天記錄一秒</h2>
-      </div>
-      <ol class="steps">
-        <li><h3>選擇今天的一秒</h3><p>從相簿選擇當天拍的照片或影片，選出一秒片段，或直接用相機拍攝一秒。</p></li>
-        <li><h3>累積到日曆</h3><p>有記錄的日子會標示在日曆上。過去的日子也可以從整個相簿中選擇內容來補上。</p></li>
-        <li><h3>合併成一部影片</h3><p>選擇期間後，會依日期順序串成一部影片，還可以加入日期標示和背景音樂。</p></li>
-      </ol>
+      <div class="section-head"><h2 id="how-title">每天一秒要怎麼記</h2></div>
+      <ol class="steps"><li><h3>選今天的一秒</h3><p>從照片或影片選出一秒，或用相機直接拍一秒。</p></li><li><h3>填滿日曆</h3><p>有記錄的日子會以縮圖出現在日曆上。漏掉的日期也可以之後補上。</p></li><li><h3>合成一部影片</h3><p>把這個月、今年或自訂期間的片段串成一部影片。</p></li></ol>
     </div>
   </section>
 
   <section class="section" id="features" aria-labelledby="features-title">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="features-title">Cholog 可以做什麼</h2>
-        <p>育兒日記、旅行、運動、寵物，把每天一點一點的變化，用一秒記錄下來。</p>
+        <h2 id="features-title">影片日記 App 能做的事</h2>
+        <p>簡短備註、照片日曆、提醒和主畫面小工具，方便你每天持續記錄。</p>
       </div>
-      <div class="feature-list">
-        <article class="feature">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="3"/><circle cx="12" cy="12.5" r="3.2"/><path d="M8 6l1.5-2h5L16 6"/></svg></div>
-          <div>
-            <h3>每天記錄一秒</h3>
-            <p>照片和影片都能做成一秒片段。在影片膠卷上選擇片段，並留下一句話備註。</p>
-            <ul>
-              <li>從相簿選擇，或用相機拍攝一秒</li>
-              <li>即使當天沒有照片，也能從整個相簿補上過去的日子</li>
-              <li>直接播放已記錄的一秒片段、編輯備註或刪除</li>
-            </ul>
-          </div>
-        </article>
-        <article class="feature">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 9.5h4M3 14.5h4M17 9.5h4M17 14.5h4"/></svg></div>
-          <div>
-            <h3>自動合併一秒影片</h3>
-            <p>將所選期間的一秒片段依日期順序串成一部影片。合併前會先檢查是否有問題片段。</p>
-            <ul>
-              <li>合併前檢查損毀或遺失的片段，失敗時顯示相關日期</li>
-              <li>日期標示、5 種背景音樂、備註字幕</li>
-              <li>完成的影片可立即分享</li>
-            </ul>
-          </div>
-        </article>
-        <article class="feature">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M12 17.5a3 3 0 1 0-3-3"/><path d="M9 12.5v2h2"/></svg></div>
-          <div>
-            <h3>日曆與過去的今天</h3>
-            <p>在每月日曆中一眼查看有記錄的日子。</p>
-            <ul>
-              <li>點選日期，依年份重看過去同一天的一秒影片</li>
-              <li>顯示連續記錄天數</li>
-              <li>立即補上昨天漏掉的紀錄，並接收每日提醒</li>
-            </ul>
-          </div>
-        </article>
-        <article class="feature">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.5-8A5.5 5.5 0 0 1 17 8.5 4.5 4.5 0 0 1 17.5 18z"/><path d="M12 11v6M9.5 14.5 12 17l2.5-2.5"/></svg></div>
-          <div>
-            <h3>備份到自己的雲端，和別人一起記錄</h3>
-            <p>紀錄預設儲存在手機上，備份則儲存在你自己的雲端。</p>
-            <ul>
-              <li>免費：匯出和還原本機 ZIP 備份</li>
-              <li>Pro：Google Drive（Android）、iCloud（iPhone）自動備份與還原</li>
-              <li>Pro：和家人、朋友在同一個專案中一起記錄</li>
-            </ul>
-          </div>
-        </article>
-      </div>
+      <article class="feature-block">
+  <div>
+    <h3>從照片或影片選一秒</h3>
+    <p>用相機拍一秒，或從已拍好的照片和影片中選出想留的一秒。也可以加上簡短備註。</p>
+    <ul><li>免費版每天 1 段</li><li>照片和影片都可以</li><li>簡短備註</li></ul>
+  </div>
+  <figure class="shot">
+    <div class="phone"><picture>
+  <source type="image/webp" srcset="/assets/shots/record-390.webp 390w" sizes="(max-width: 640px) calc(min(280px, 72vw) - 16px), 264px">
+  <img src="/assets/shots/record-390.jpg" width="390" height="845" alt="Cholog 記錄畫面，可拍攝一秒或從相簿選擇片段。" loading="lazy" decoding="async" fetchpriority="low">
+</picture></div>
+    <figcaption>拍攝一秒，或從相簿選擇</figcaption>
+  </figure>
+</article><article class="feature-block reverse">
+  <figure class="shot">
+    <div class="phone"><picture>
+  <source type="image/webp" srcset="/assets/shots/calendar-390.webp 390w" sizes="(max-width: 640px) calc(min(280px, 72vw) - 16px), 264px">
+  <img src="/assets/shots/calendar-390.jpg" width="390" height="845" alt="Cholog 月曆，已記錄的日期有照片縮圖。" loading="lazy" decoding="async" fetchpriority="low">
+</picture></div>
+    <figcaption>用照片日曆看整個月</figcaption>
+  </figure>
+  <div>
+    <h3>縮圖日曆與連續記錄</h3>
+    <p>有記錄的日子會以照片出現在日曆上。連續記錄天數能幫助你持續下去，漏掉的日期也可以之後補上。</p>
+    <ul><li>每日縮圖</li><li>連續記錄天數</li><li>補上過去日期</li></ul>
+  </div>
+</article><article class="feature-block">
+  <div>
+    <h3>依期間合併成一部影片</h3>
+    <p>把一個月、一年或自訂期間的一秒片段串起來。可加上備註字幕和日期，再儲存或分享。</p>
+    <ul><li>月、年或自訂期間</li><li>備註字幕和日期</li><li>儲存與分享</li></ul>
+  </div>
+  <figure class="shot">
+    <div class="phone"><picture>
+  <source type="image/webp" srcset="/assets/shots/compile-390.webp 390w" sizes="(max-width: 640px) calc(min(280px, 72vw) - 16px), 264px">
+  <img src="/assets/shots/compile-390.jpg" width="390" height="845" alt="Cholog 合併畫面，把這個月的片段串成一部影片。" loading="lazy" decoding="async" fetchpriority="low">
+</picture></div>
+    <figcaption>選擇期間，合成一部影片</figcaption>
+  </figure>
+</article><article class="feature-block reverse">
+  <figure class="shot">
+    <div class="phone"><picture>
+  <source type="image/webp" srcset="/assets/shots/library-390.webp 390w" sizes="(max-width: 640px) calc(min(280px, 72vw) - 16px), 264px">
+  <img src="/assets/shots/library-390.jpg" width="390" height="845" alt="Cholog 影片收藏庫，列出可播放的月份影片。" loading="lazy" decoding="async" fetchpriority="low">
+</picture></div>
+    <figcaption>在收藏庫重看合成影片</figcaption>
+  </figure>
+  <div>
+    <h3>重看完成的影片</h3>
+    <p>合成好的影片會留在收藏庫。你可以重看月份或年度紀錄，再儲存或分享。</p>
+    <ul><li>影片收藏庫</li><li>重新播放</li><li>儲存與分享</li></ul>
+  </div>
+</article>
     </div>
   </section>
 
-  <section class="section section-surface" id="pricing" aria-labelledby="pricing-title">
+  <section class="section section-surface" aria-labelledby="uses-title">
+    <div class="wrap">
+      <div class="section-head"><h2 id="uses-title">常見的使用方式</h2></div>
+      <div class="uses"><article><h3>寶寶成長影片</h3><p>每天留下孩子的一秒，再做成成長影片。</p></article><article><h3>寵物日常紀錄</h3><p>把狗狗或貓咪的一天記在日曆上，之後再串成影片。</p></article><article><h3>每日 Vlog 與旅行紀錄</h3><p>旅行、紀念日或運動，都能用短片段留下每天的變化。</p></article><article><h3>年度回顧影片</h3><p>一個月或一年結束時，把累積的一秒合成一部影片。</p></article></div>
+    </div>
+  </section>
+
+  <section class="section" id="pricing" aria-labelledby="pricing-title">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="pricing-title">免費版與 Cholog Pro 比較</h2>
-        <p>免費版也能每天記錄並合併成影片。如果想記錄更多內容或使用自動雲端備份，請選擇 Pro。</p>
+        <h2 id="pricing-title">免費版與 Cholog Pro 價格</h2>
+        <p>免費就能每天記錄一秒並合成影片。若要分開多個專案、使用更多片段、4K 輸出和雲端備份，可選擇 Pro。</p>
       </div>
       <div class="table-scroll">
         <table>
           <thead><tr><th scope="col">功能</th><th scope="col">免費</th><th scope="col" class="pro">Cholog Pro</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">專案</th><td>1 個</td><td class="pro">無限</td></tr>
-            <tr><th scope="row">每天的一秒片段</th><td>1 個</td><td class="pro">最多 3 個</td></tr>
-            <tr><th scope="row">片段長度</th><td>1 秒</td><td class="pro">0.5～3 秒</td></tr>
-            <tr><th scope="row">合併影片</th><td>1080p</td><td class="pro">4K UHD，移除浮水印</td></tr>
-            <tr><th scope="row">備份</th><td>匯出和還原本機 ZIP 備份</td><td class="pro">Google Drive、iCloud 自動備份 + 本機 ZIP 備份</td></tr>
-            <tr><th scope="row">共同記錄</th><td>—</td><td class="pro">共享專案</td></tr>
-            <tr><th scope="row">廣告</th><td>橫幅廣告，以及完成影片後的全螢幕廣告</td><td class="pro">無廣告</td></tr>
-          </tbody>
+          <tbody><tr><th scope="row">每天片段</th><td>1 段</td><td class="pro">多段</td></tr><tr><th scope="row">專案</th><td>一本日記</td><td class="pro">多個專案</td></tr><tr><th scope="row">片段長度</th><td>1 秒</td><td class="pro">0.5 到 3 秒</td></tr><tr><th scope="row">輸出</th><td>合併、儲存、分享</td><td class="pro">4K 輸出，無浮水印</td></tr><tr><th scope="row">備份</th><td>匯出 ZIP 備份</td><td class="pro">iCloud 與 Google Drive 備份</td></tr><tr><th scope="row">廣告</th><td>橫幅廣告，合併後全螢幕廣告</td><td class="pro">無廣告</td></tr></tbody>
         </table>
       </div>
-      <div class="plans">
-        <div class="plan"><p class="name">Pro 月訂閱</p><p class="price">₩3,900</p><p class="note">每月自動續訂 · 美國價格: $3.99</p></div>
-        <div class="plan reco"><p class="name">Pro 年訂閱</p><p class="price">₩24,000</p><p class="note">每年自動續訂 · 每月 ₩2,000 · 美國價格: $24.99</p></div>
-        <div class="plan"><p class="name">Pro 永久</p><p class="price">₩49,000</p><p class="note">一次付費，持續使用 · 美國價格: $49.99</p></div>
-      </div>
-      <p class="fine">價格以韓國為準，商店顯示的金額可能因國家和稅金而異。</p>
+      <div class="plans"><div class="plan"><p class="name">Pro 月訂閱</p><p class="price">$3.99</p><p class="note">每月付款</p></div><div class="plan reco"><p class="name">Pro 年訂閱</p><p class="price">$24.99</p><p class="note">每月約 $2.08</p></div><div class="plan"><p class="name">Pro 永久</p><p class="price">$49.99</p><p class="note">一次購買</p></div></div>
+      <p class="fine">韓國商店價格為 ₩3,900、₩24,000、₩49,000。實際金額可能因國家與稅金而不同。</p>
     </div>
   </section>
 
-  <section class="section band" aria-labelledby="privacy-title">
-    <div class="wrap band-grid">
-      <div>
-        <h2 id="privacy-title">紀錄只留在你的手機和你的雲端</h2>
-        <p style="margin-top:14px">Cholog 不需要註冊就能立即使用。詳細內容請參閱： <a href="/privacy.html" hreflang="ko">隱私權政策</a>。</p>
+  <section class="section section-surface" aria-labelledby="privacy-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="privacy-title">紀錄會存在你的裝置上</h2>
+        <p>詳細內容請見隱私權政策。 <a href="/privacy.html">隱私權政策</a></p>
       </div>
-      <ul>
-        <li>記錄的一秒片段和影片預設儲存在裝置上。</li>
-        <li>雲端備份只會儲存在你自己的 Google Drive 或 iCloud，開發者無法存取。</li>
-        <li>付款由 Google Play 和 App Store 處理，Cholog 不會取得你的卡片資訊。</li>
-      </ul>
+      <ul class="note-list"><li>照片、影片和備註預設儲存在你的裝置上。</li><li>可免費匯出 ZIP 備份。</li><li>Pro 可備份到 iCloud 或 Google Drive。</li><li>支援深色模式、每日提醒和主畫面小工具。</li></ul>
     </div>
   </section>
 
   <section class="section" id="faq" aria-labelledby="faq-title">
     <div class="wrap">
       <div class="section-head"><h2 id="faq-title">常見問題</h2></div>
-      <div class="faq">
-        <details open><summary>每天一秒的影片日記 Cholog 要怎麼使用？</summary><p>每天從相簿選擇當天的照片或影片，選出一秒片段，或直接用相機拍攝一秒。累積一些紀錄後，選擇期間就能合併成一部影片。</p></details>
-        <details><summary>Cholog 免費版可以使用哪些功能？</summary><p>免費版可使用 1 個專案、每天 1 個一秒片段、1080p 影片合併，以及本機 ZIP 備份的匯出和還原。Pro 月訂閱為 3,900 韓元，年訂閱為 24,000 韓元，永久使用為 49,000 韓元。</p></details>
-        <details><summary>我的影片和照片會儲存在開發者的伺服器上嗎？</summary><p>不會。記錄的一秒片段和影片預設儲存在手機上。開啟備份後，會儲存在你自己的 Google Drive 或 iCloud，開發者無法存取這些內容。</p></details>
-        <details><summary>換手機時可以轉移紀錄嗎？</summary><p>可以。你可以免費匯出本機 ZIP 備份，並在新手機上還原。使用 Pro 也能從 Google Drive（Android）或 iCloud（iPhone）備份還原。</p></details>
-        <details><summary>可以重看去年今天的影片嗎？</summary><p>可以。在日曆上點選日期，就能依年份重看過去同一天記錄的一秒影片。</p></details>
-        <details><summary>如何取消 Cholog Pro 訂閱？</summary><p>Android 可在 Google Play 商店的訂閱選單中取消，iPhone 可在「設定」的訂閱項目中取消。詳細步驟請參閱： <a href="/support.html#cancel" hreflang="ko">支援頁面</a>。</p></details>
-        <details><summary>Cholog 可以當作 1 Second Everyday 的替代 App 嗎？</summary><p>可以。Cholog 讓你每天記錄一秒，並將片段合併成一部影片。照片和影片都能使用，不需註冊，紀錄會儲存在你的裝置上。</p></details>
-      </div>
+      <div class="faq"><details><summary>每天一秒影片日記 App 要怎麼用？</summary><p>每天從照片或影片選一秒，或用相機拍一秒。累積之後，再選期間合成一部影片。</p></details><details><summary>可以做寶寶成長影片嗎？</summary><p>可以。每天留下孩子的一秒，就能把一個月或一年合成成長影片。</p></details><details><summary>可以記錄寵物日常嗎？</summary><p>可以。把狗狗或貓咪的每日照片放進日曆，再合併想要的日期。</p></details><details><summary>年度回顧影片怎麼做？</summary><p>打開合併，選擇今年或自訂期間，加上備註字幕和日期，再儲存或分享。</p></details><details><summary>Cholog 免費嗎？</summary><p>可以。免費版每天可記錄 1 段並合成影片。免費版會顯示橫幅廣告，合併後會出現全螢幕廣告。</p></details><details><summary>Cholog Pro 多少錢？</summary><p>美國價格為每月 $3.99、每年 $24.99、永久 $49.99。韓國價格為每月 3,900 韓元、每年 24,000 韓元、永久 49,000 韓元。</p></details><details><summary>影片存在哪裡？</summary><p>預設存在你的裝置上。可免費匯出 ZIP 備份。Pro 可備份到 iCloud 或 Google Drive。</p></details><details><summary>漏掉的日期可以之後補上嗎？</summary><p>可以。打開過去的日期，之後再從照片或影片補上一秒。</p></details></div>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-title">
+    <div class="wrap">
+      <h2 id="cta-title">從今天的一秒開始記錄</h2>
+      <p>可在 App Store 與 Google Play 下載 Cholog。</p>
+      <div class="stores">
+  <a class="store-btn" href="https://apps.apple.com/app/id6853110525"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6 0 0-2.5-1-2.5-3.8zM14.1 5.9c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg><span><small>下載</small><strong>App Store</strong></span></a>
+  <a class="store-btn" href="https://play.google.com/store/apps/details?id=app.cholog.diary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17c0 .5.3.9.7 1.1L14.6 12 4.7 2.4C4.3 2.6 4 3 4 3.5z" fill="#34C77B"/><path d="M17.8 8.9 14.6 12l3.2 3.1 3-1.7c1-.6 1-1.9 0-2.5l-3-1.7z" fill="#F5C542"/><path d="M4.7 2.4 14.6 12l3.2-3.1L6.6 1.9c-.7-.4-1.4-.2-1.9.5z" fill="#E5534B"/><path d="m4.7 21.6 9.9-9.6 3.2 3.1-11.2 7c-.7.4-1.4.2-1.9-.5z" fill="#4C8DF6"/></svg><span><small>下載</small><strong>Google Play</strong></span></a>
+</div>
     </div>
   </section>
 </main>
-
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <div>
       <p class="footer-brand">Cholog</p>
       <a class="footer-mail" href="mailto:info@yodams.com">info@yodams.com</a>
     </div>
-    <nav class="footer-links" aria-label="頁尾選單">
-      <a href="/support.html" hreflang="ko">支援</a>
-      <a href="/terms.html" hreflang="ko">服務條款</a>
-      <a href="/privacy.html" hreflang="ko">隱私權政策</a>
+    <nav class="footer-links" aria-label="支援">
+      <a href="/support.html">支援</a>
+      <a href="/terms.html">服務條款</a>
+      <a href="/privacy.html">隱私權政策</a>
     </nav>
-    <p class="footer-language">隱私權政策、服務條款和支援頁面目前提供韓文版本。</p>
+    <p class="footer-language">隱私權政策、服務條款與支援頁面目前為韓文。</p>
     <p class="footer-copy">© 2026 YODAM</p>
   </div>
 </footer>

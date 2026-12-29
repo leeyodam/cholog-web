@@ -5,9 +5,11 @@ GitHub Pages로 게시하며 주소는 <https://cholog.yodams.com/> 입니다.
 
 | 파일 | 내용 |
 | --- | --- |
-| `index.html` | 랜딩 페이지 (기능, 무료/Pro 비교, FAQ, JSON-LD) |
+| `index.html`, `en/`, `ja/`, `de/`, `fr/`, `es/`, `zh-hant/`, `pt/` | 언어별 랜딩 페이지 (기능, 요금, FAQ, JSON-LD) |
+| `DESIGN.md` | 사이트 디자인 토큰 |
+| `scripts/build_site.py` | 언어별 랜딩 페이지, sitemap, llms.txt 생성 |
 | `terms.html`, `terms/index.html` | 이용약관. 앱의 `https://cholog.yodams.com/terms` 링크를 위해 `terms/index.html` 사본을 둡니다. |
-| `privacy.html`, `privacy/index.html` | 개인정보처리방침. 앱의 `https://cholog.yodams.com/privacy` 링크를 위해 `privacy/index.html` 사본을 둡니다. |
+| `privacy.html`, `privacy/index.html` | 개인정보처리방침. Google Play는 `https://cholog.yodams.com/privacy`, App Store는 `https://cholog.yodams.com/privacy.html`을 씁니다. 두 주소 모두 HTTP 200으로 같은 방침을 보여 주도록 루트 `privacy.html`과 `privacy/index.html`을 함께 둡니다. |
 | `support.html` | 지원 및 자주 묻는 질문 |
 | `404.html` | 없는 주소 안내 |
 | `styles.css`, `assets/` | 공통 스타일, 아이콘, OG 이미지 |
