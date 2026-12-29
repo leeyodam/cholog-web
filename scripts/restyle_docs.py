@@ -28,10 +28,21 @@ HEADER = """<a class="skip-link" href="#main">본문으로 건너뛰기</a>
   <div class="wrap header-inner">
     <a class="brand" href="/"><img src="/assets/icon-96.png" width="40" height="40" alt="">초록 <small>Cholog</small></a>
     <nav class="nav" aria-label="주요 메뉴">
-      <a href="/#features">기능</a>
-      <a href="/support.html"{support_cur}>지원</a>
-      <a href="/privacy.html"{privacy_cur}>개인정보처리방침</a>
-      <a href="/terms.html"{terms_cur}>이용약관</a>
+      <div class="nav-links">
+        <a href="/#features">기능</a>
+        <a href="/support.html"{support_cur}>지원</a>
+        <a href="/privacy.html"{privacy_cur}>개인정보처리방침</a>
+        <a href="/terms.html"{terms_cur}>이용약관</a>
+      </div>
+      <details class="menu">
+        <summary aria-label="메뉴">메뉴</summary>
+        <div class="menu-panel">
+          <a href="/#features">기능</a>
+          <a href="/support.html"{support_cur}>지원</a>
+          <a href="/privacy.html"{privacy_cur}>개인정보처리방침</a>
+          <a href="/terms.html"{terms_cur}>이용약관</a>
+        </div>
+      </details>
     </nav>
   </div>
 </header>"""

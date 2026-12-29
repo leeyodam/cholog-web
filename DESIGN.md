@@ -28,6 +28,9 @@ Dark mode follows `prefers-color-scheme`. Contrast for body and muted text is at
 - H2: `clamp(1.5rem, 1.25rem + 1.1vw, 2rem)`
 - H3: `clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem)`
 - Body line length: `66ch`
+- Korean: `word-break: keep-all`, `overflow-wrap: anywhere`, `line-break: strict`
+- Japanese and Traditional Chinese: `word-break: auto-phrase`, `line-break: strict`
+- Headings: `text-wrap: balance`. Paragraphs: `text-wrap: pretty`
 
 ## Layout
 
@@ -35,6 +38,7 @@ Dark mode follows `prefers-color-scheme`. Contrast for body and muted text is at
 - Header height: `72px`
 - Tap targets: at least `48px`
 - Hero: heading, short lead, store buttons, then the product screenshot
+- Header: one line on desktop and mobile. Mobile uses the language switcher and a compact menu.
 - Radius: `16px` cards, `32px` phone frames
 
 ## Motion

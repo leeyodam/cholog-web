@@ -47,6 +47,7 @@ T["ko"] = {
     "og_alt": "초록 앱의 사진 캘린더 화면과 하루 1초 영상 일기 소개",
     "skip": "본문으로 건너뛰기",
     "nav_label": "주요 메뉴",
+    "menu_label": "메뉴",
     "nav": [("기능", "#features"), ("요금", "#pricing"), ("질문", "#faq"), ("지원", "/support.html")],
     "lang_label": "언어",
     "h1": "하루 1초 영상 일기 앱 초록",
@@ -170,6 +171,7 @@ T["en"] = {
     "og_alt": "Cholog calendar screen and 1 second a day video diary",
     "skip": "Skip to content",
     "nav_label": "Main menu",
+    "menu_label": "Menu",
     "nav": [("Features", "#features"), ("Pricing", "#pricing"), ("FAQ", "#faq"), ("Support", "/support.html")],
     "lang_label": "Language",
     "h1": "1 second a day video diary",
@@ -294,6 +296,7 @@ T["ja"] = {
     "og_alt": "Chologの写真カレンダー画面と毎日1秒の動画日記",
     "skip": "本文へスキップ",
     "nav_label": "メインメニュー",
+    "menu_label": "メニュー",
     "nav": [("機能", "#features"), ("料金", "#pricing"), ("質問", "#faq"), ("サポート", "/support.html")],
     "lang_label": "言語",
     "h1": "毎日1秒の動画日記アプリ",
@@ -417,6 +420,7 @@ T["de"] = {
     "og_alt": "Cholog-Kalender und Videotagebuch mit 1 Sekunde am Tag",
     "skip": "Zum Inhalt springen",
     "nav_label": "Hauptmenü",
+    "menu_label": "Menü",
     "nav": [("Funktionen", "#features"), ("Preise", "#pricing"), ("FAQ", "#faq"), ("Support", "/support.html")],
     "lang_label": "Sprache",
     "h1": "Videotagebuch mit 1 Sekunde am Tag",
@@ -540,6 +544,7 @@ T["fr"] = {
     "og_alt": "Calendrier Cholog et journal vidéo d'une seconde par jour",
     "skip": "Aller au contenu",
     "nav_label": "Menu principal",
+    "menu_label": "Menu",
     "nav": [("Fonctions", "#features"), ("Tarifs", "#pricing"), ("FAQ", "#faq"), ("Assistance", "/support.html")],
     "lang_label": "Langue",
     "h1": "Journal vidéo d'une seconde par jour",
@@ -663,6 +668,7 @@ T["es"] = {
     "og_alt": "Calendario de Cholog y diario en vídeo de 1 segundo al día",
     "skip": "Saltar al contenido",
     "nav_label": "Menú principal",
+    "menu_label": "Menú",
     "nav": [("Funciones", "#features"), ("Precios", "#pricing"), ("Preguntas", "#faq"), ("Ayuda", "/support.html")],
     "lang_label": "Idioma",
     "h1": "Diario en vídeo de 1 segundo al día",
@@ -786,6 +792,7 @@ T["zh"] = {
     "og_alt": "Cholog 照片日曆畫面與每天一秒影片日記",
     "skip": "跳到主要內容",
     "nav_label": "主要選單",
+    "menu_label": "選單",
     "nav": [("功能", "#features"), ("價格", "#pricing"), ("常見問題", "#faq"), ("支援", "/support.html")],
     "lang_label": "語言",
     "h1": "每天一秒影片日記 App",
@@ -909,6 +916,7 @@ T["pt"] = {
     "og_alt": "Calendário do Cholog e diário em vídeo de 1 segundo por dia",
     "skip": "Ir para o conteúdo",
     "nav_label": "Menu principal",
+    "menu_label": "Menu",
     "nav": [("Recursos", "#features"), ("Preços", "#pricing"), ("Perguntas", "#faq"), ("Suporte", "/support.html")],
     "lang_label": "Idioma",
     "h1": "Diário em vídeo de 1 segundo por dia",
@@ -1170,6 +1178,10 @@ def render(lang: dict) -> str:
     url = SITE + lang["path"]
     home = lang["path"]
     nav = "".join(f'<a href="{href}">{esc(label)}</a>' for label, href in t["nav"])
+    menu = f'''<details class="menu">
+        <summary aria-label="{esc(t["menu_label"])}">{esc(t["menu_label"])}</summary>
+        <div class="menu-panel">{nav}</div>
+      </details>'''
     steps = "".join(
         f"<li><h3>{esc(h)}</h3><p>{esc(p)}</p></li>" for h, p in t["steps"]
     )
@@ -1265,8 +1277,9 @@ def render(lang: dict) -> str:
   <div class="wrap header-inner">
     <a class="brand" href="{home}"><img src="/assets/icon-96.png" width="40" height="40" alt="">{esc(t["brand"])}{" <small>Cholog</small>" if lang["code"]=="ko" else ""}</a>
     <nav class="nav" aria-label="{esc(t["nav_label"])}">
-      {nav}
+      <div class="nav-links">{nav}</div>
       {lang_switcher(lang, t)}
+      {menu}
     </nav>
   </div>
 </header>
