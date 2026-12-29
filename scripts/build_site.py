@@ -5,6 +5,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from analytics import GA_SNIPPET, VERIFICATION
+
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://cholog.yodams.com"
 APP_STORE = "https://apps.apple.com/app/id6853110525"
@@ -1486,6 +1488,8 @@ def render(lang: dict) -> str:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{GA_SNIPPET}
+{VERIFICATION}
 <title>{esc(t["title"])}</title>
 <meta name="description" content="{esc(t["description"])}">
 <meta name="color-scheme" content="only light">
