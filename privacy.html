@@ -3,6 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-48VTQT9CQ1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-48VTQT9CQ1');
+</script>
 <meta name="theme-color" content="#f7f8f6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101412" media="(prefers-color-scheme: dark)">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -56,7 +65,7 @@
   <div class="wrap doc-wrap">
     <div class="doc-head">
       <h1>초록(Cholog) 개인정보처리방침</h1>
-      <p class="meta">시행일: 2026년 12월 24일 · 광고 관련 내용 개정: 2026년 12월 28일</p>
+      <p class="meta">시행일: 2026년 12월 29일</p>
     </div>
     <nav class="toc" aria-label="개인정보처리방침 목차">
       <ol>
@@ -86,6 +95,8 @@
       <li><strong>공동 기록(Pro) 동기화</strong>: 이용자가 공동 기록 기능을 사용할 때 초대 코드로 참여한 프로젝트의 기록을 참여자 사이에 동기화합니다. 공동 기록은 서버 준비 후 제공됩니다.</li>
       <li><strong>초록 Pro 결제 및 구매 상태 확인</strong>: Google Play와 Apple App Store의 인앱결제를 통해 Pro 구매 여부를 확인합니다.</li>
       <li><strong>무료 버전 광고 제공</strong>: Google AdMob 광고 SDK를 통해 캘린더와 보관함 하단의 배너 광고, 필름 합치기 완료 후의 전면 광고를 제공하고 광고 성과를 측정하며 부정 광고를 방지합니다. 초록 Pro를 이용하는 동안에는 광고가 표시되지 않습니다.</li>
+      <!-- analytics-privacy -->
+      <li><strong>이용 통계 분석 및 서비스 개선</strong>: 개발자는 웹사이트에서 Google LLC의 Google Analytics를, 앱에서 Google LLC의 Google Firebase Analytics를 사용하여 익명의 이용 통계를 수집합니다. 수집한 정보는 방문과 기능 이용 현황을 파악하고 웹사이트와 앱을 개선하는 데 사용합니다.</li>
       <li><strong>고객 문의 응대</strong>: 이용자가 <a href="mailto:info@yodams.com">info@yodams.com</a>으로 직접 보낸 문의를 처리하고 답변합니다.</li>
     </ol>
 
@@ -97,6 +108,7 @@
       <li><strong>공동 기록 데이터</strong>: 해당 프로젝트가 삭제되거나 이용자가 삭제를 요청할 때까지 보관하며, 삭제 요청 시 지체 없이 파기합니다.</li>
       <li><strong>이메일 문의 내역</strong>: 문의 처리 완료 후 1년 이내에 파기합니다. 다만 관계 법령에 따라 보존할 의무가 있는 경우 해당 기간 동안 보관합니다.</li>
       <li><strong>광고 관련 정보(Google AdMob)</strong>: Google의 광고 데이터 보관 정책에 따라 보관됩니다.</li>
+      <li><strong>이용 통계(Google Analytics, Google Firebase Analytics)</strong>: Google Analytics에 설정된 데이터 보관 기간에 따라 보관됩니다.</li>
       <li><strong>인앱결제 내역</strong>: Google Play 및 Apple App Store의 정책과 「전자상거래 등에서의 소비자보호에 관한 법률」에 따릅니다.</li>
     </ol>
 
@@ -111,6 +123,13 @@
         </ul>
       </li>
       <li><strong>자동으로 처리되는 항목(무료 버전 광고)</strong>: Google AdMob 광고 SDK가 광고 ID(Android 광고 ID, iOS는 추적 허용 시의 광고 식별자), IP 주소(IP 주소로 추정한 대략적인 위치 포함), 기기 및 앱 정보, 진단 정보, 광고 노출·클릭 등 광고 상호작용 정보를 처리할 수 있습니다. 개발자는 이용자가 기록한 사진·영상·메모·필름을 광고 SDK에 전달하지 않습니다.</li>
+      <li><strong>자동으로 수집되는 항목(이용 통계)</strong>
+        <ul>
+          <li>웹사이트(Google Analytics): 방문한 페이지, 유입 경로, 웹사이트 이용 기록, 쿠키 식별자, 브라우저 및 기기·운영체제 정보, 대략적인 지역</li>
+          <li>앱(Google Firebase Analytics): 앱 사용 이벤트, 기기 및 운영체제 정보, 앱 인스턴스 ID, 대략적인 지역</li>
+        </ul>
+        개발자는 이용자가 기록한 사진·영상·메모·필름을 Google Analytics나 Google Firebase Analytics에 전달하지 않습니다.
+      </li>
       <li><strong>기기 권한</strong>: 앱은 기능 제공을 위해 아래 권한을 요청할 수 있습니다. 권한은 해당 기능을 사용할 때 요청되며, 허용하지 않아도 다른 기능은 이용할 수 있습니다. 권한은 기기 설정에서 언제든 끌 수 있습니다.</li>
     </ol>
     <div class="table-scroll mt-12">
@@ -138,13 +157,17 @@
 
     <p class="note mt-10">※ 앱에 포함된 Google AdMob(광고) SDK를 통해 Google LLC가 Google의 개인정보처리방침에 따라 광고 관련 정보를 처리할 수 있으며, 이 정보는 미국 등 Google이 운영하는 국외 서버로 전송될 수 있습니다. 전송은 무료 버전에서 광고를 요청할 때 네트워크를 통해 이루어집니다. 자세한 내용은 <a href="https://policies.google.com/privacy?hl=ko" rel="noopener">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/partner-sites?hl=ko" rel="noopener">Google 서비스 이용 파트너 사이트의 데이터 사용 안내</a>를 참고해 주세요.</p>
 
+    <p class="note mt-10">※ 이용 통계의 국외 이전: Google LLC(미국)는 웹사이트와 앱의 이용 통계 분석을 위해 제3조의 이용 통계 항목을 처리하며, 이 정보는 미국 등 Google이 운영하는 국외 서버로 전송될 수 있습니다. 전송은 이용자가 웹사이트에 방문하거나 앱을 사용할 때 네트워크를 통해 이루어집니다. 보유 기간은 Google의 데이터 보관 정책에 따르며, 수집을 거부하는 방법은 제5조와 제7조에서 확인할 수 있습니다. 자세한 내용은 <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase 개인정보 및 보안 안내</a>를 참고해 주세요.</p>
+
     <h2 id="p5">제5조 (개인정보처리의 위탁에 관한 사항)</h2>
-    <p>개발자는 현재 개인정보 처리 업무를 외부 업체에 위탁하고 있지 않습니다. 다만 무료 버전의 앱은 광고 게재를 위해 Google AdMob SDK를 사용합니다.</p>
+    <p>개발자는 이용 통계 분석을 위해 다음과 같이 개인정보 처리 업무를 위탁하고 있습니다. 무료 버전의 앱은 이와 별도로 광고 게재를 위해 Google AdMob SDK를 사용합니다.</p>
     <ul>
-      <li>위탁받는 자(수탁자): 해당 없음</li>
-      <li>위탁하는 업무의 내용: 해당 없음</li>
+      <li>위탁받는 자(수탁자): Google LLC (Google Analytics, Google Firebase Analytics)</li>
+      <li>위탁하는 업무의 내용: 웹사이트 방문 및 앱 사용 통계의 수집과 분석</li>
     </ul>
-    <p class="note mt-10">공식 웹사이트(cholog.yodams.com)는 GitHub, Inc.의 GitHub Pages로 호스팅되며, 웹사이트 접속 시 GitHub가 보안과 서비스 제공을 위해 접속 기록(IP 주소 등)을 처리할 수 있습니다. 웹사이트는 방문 통계 분석 도구나 광고를 사용하지 않습니다.</p>
+    <p class="note mt-10">공식 웹사이트(cholog.yodams.com)는 GitHub, Inc.의 GitHub Pages로 호스팅되며, 웹사이트 접속 시 GitHub가 보안과 서비스 제공을 위해 접속 기록(IP 주소 등)을 처리할 수 있습니다. 웹사이트는 광고를 게재하지 않습니다.</p>
+    <p><strong>자동 수집 장치(쿠키 등)의 사용</strong>: 공식 웹사이트는 Google LLC의 Google Analytics 쿠키를 사용하여 방문 페이지와 유입 경로 등 익명의 방문 통계를 수집합니다. 앱은 Google LLC의 Google Firebase Analytics를 사용하여 앱 인스턴스 ID를 기준으로 익명의 사용 통계를 수집합니다.</p>
+    <p>웹사이트의 쿠키 수집을 원하지 않으면 브라우저 설정에서 쿠키 저장을 거부하거나 저장된 쿠키를 삭제할 수 있습니다. <a href="https://tools.google.com/dlpage/gaoptout?hl=ko" rel="noopener">Google Analytics 차단 브라우저 부가기능</a>을 설치하여 Google Analytics의 정보 수집을 거부할 수도 있습니다.</p>
 
     <h2 id="p7">제6조 (개인정보의 파기 절차 및 방법에 관한 사항)</h2>
     <ol>
@@ -159,6 +182,7 @@
       <li>앱 안의 기록은 이용자가 앱에서 직접 수정하거나 삭제할 수 있습니다.</li>
       <li>권리 행사는 <a href="mailto:info@yodams.com">info@yodams.com</a>으로 요청할 수 있으며, 개발자는 이에 대해 지체 없이 조치합니다.</li>
       <li><strong>맞춤형 광고 거부</strong>: 이용자는 <a href="https://myadcenter.google.com/" rel="noopener">Google 내 광고 센터</a>에서 맞춤형 광고를 끌 수 있습니다. Android에서는 설정의 개인정보 보호 또는 Google 광고 설정에서 광고 ID를 재설정하거나 삭제할 수 있고, iOS에서는 설정 &gt; 개인정보 보호 및 보안 &gt; 추적에서 앱의 추적을 제한할 수 있습니다. 맞춤형 광고를 거부해도 광고는 계속 표시될 수 있으며, 광고를 완전히 없애려면 초록 Pro를 이용할 수 있습니다.</li>
+      <li><strong>이용 통계 수집 제한</strong>: 웹사이트에서는 제5조에 안내된 브라우저 쿠키 설정이나 Google Analytics 차단 브라우저 부가기능을 사용할 수 있습니다. 앱에서는 Android 기기의 설정에서 광고 ID를 재설정하거나 삭제할 수 있고, iPhone에서는 설정 &gt; 개인정보 보호 및 보안 &gt; 추적에서 광고 추적을 제한할 수 있습니다. 광고 ID를 재설정하거나 추적을 제한해도 앱 인스턴스 ID를 이용한 사용 통계 수집이 모두 중단되지는 않습니다. 앱을 삭제하면 해당 기기에서 더 이상 사용 통계가 전송되지 않으며, 이미 수집된 이용 통계의 삭제나 처리 중단은 <a href="mailto:info@yodams.com">info@yodams.com</a>으로 요청할 수 있습니다.</li>
       <li>권리 행사는 정보주체의 법정대리인이나 위임을 받은 자 등 대리인을 통하여 할 수 있습니다.</li>
     </ol>
 
@@ -190,9 +214,9 @@
 
     <h2 id="p12">제11조 (개인정보처리방침의 변경에 관한 사항)</h2>
     <ul>
-      <li>이 개인정보처리방침은 2026년 12월 24일부터 적용됩니다.</li>
+      <li>이 개인정보처리방침은 2026년 12월 29일부터 적용됩니다.</li>
       <li>법령 및 방침에 따른 변경 내용의 추가, 삭제 및 정정이 있는 경우에는 변경사항의 시행 7일 전부터 이 페이지를 통하여 고지합니다.</li>
-      <li>이전 개인정보처리방침: 최초 제정 2026년 12월 24일. 2026년 12월 28일 Google AdMob 광고 및 광고 ID 처리 관련 내용 추가.</li>
+      <li>이전 개인정보처리방침: 최초 제정 2026년 12월 24일. 2026년 12월 28일 Google AdMob 광고 및 광고 ID 처리 관련 내용 추가. 2026년 12월 29일 Google Analytics 및 Google Firebase Analytics 이용 관련 내용 추가.</li>
     </ul>
   </div>
 </main>
